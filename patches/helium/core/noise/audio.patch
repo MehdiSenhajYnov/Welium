@@ -15,8 +15,8 @@
       "Adds insignificant noise to canvas pixels during readback to deceive canvas-based fingerprinting. Helium flag.",
       kOsAll, FEATURE_VALUE_TYPE(blink::features::kHeliumNoiseCanvas)},
 +    {helium::kHeliumNoiseAudioCommandLine,
-+     "[Helium Noise] Jitter audio context data",
-+     "Adds insignificant jitter to audio data to deceive AudioContext-based fingerprinting. Helium flag.",
++     "[Welium Noise] Jitter audio context data",
++     "Adds insignificant jitter to audio data to deceive AudioContext-based fingerprinting. Welium flag.",
 +     kOsAll, FEATURE_VALUE_TYPE(blink::features::kHeliumNoiseAudio)},
  #endif  /* CHROME_BROWSER_HELIUM_FLAG_ENTRIES_H_ */
 --- a/third_party/blink/common/features.cc

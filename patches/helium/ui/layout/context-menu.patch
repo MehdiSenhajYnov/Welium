@@ -28,7 +28,7 @@
                 Right
        </message>
  
-+      <!-- Helium Browser Layout Strings -->
++      <!-- Welium Browser Layout Strings -->
 +      <if expr="use_titlecase">
 +        <then>
 +          <message name="IDS_BROWSER_LAYOUT_MENU" desc="In Title Case: The submenu for browser layout options.">
@@ -71,7 +71,7 @@
 +          </message>
 +        </else>
 +      </if>
-+      <!-- /Helium Browser Layout Strings -->
++      <!-- /Welium Browser Layout Strings -->
 +
        <!-- Vertical Tab Strings -->
        <if expr="use_titlecase">
@@ -154,7 +154,7 @@
    command_updater_.UpdateCommandEnabled(IDC_SHOW_SEARCH_TOOLS, true);
    command_updater_.UpdateCommandEnabled(IDC_SHOW_AI_MODE_OMNIBOX_BUTTON, true);
  
-+  // Helium layout menu
++  // Welium layout menu
 +  command_updater_.UpdateCommandEnabled(IDC_BROWSER_LAYOUT_MENU, true);
 +  command_updater_.UpdateCommandEnabled(IDC_BROWSER_LAYOUT_CLASSIC, true);
 +  command_updater_.UpdateCommandEnabled(IDC_BROWSER_LAYOUT_DYNAMIC, true);

@@ -7,14 +7,9 @@ body:
     attributes:
       value: |
         Before submitting this request, please search existing issues and make sure it's unique.
-        If you ignore this text, and create this one, you will be permanently banned from
-        interacting with the entire organization.
-
-        Please do not use AI for writing your request's description, no one wishes
-        to read that and thus your request will be closed.
 
         If your request is for a platform-specific feature (e.g. for macOS), please
-        submit it to the relevant platform repo instead of the generic "helium" repo.
+        mention the platform clearly.
   - type: input
     id: description
     attributes:

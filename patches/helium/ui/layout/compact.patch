@@ -17,7 +17,7 @@
       kOsDesktop, FEATURE_VALUE_TYPE(blink::features::kHeliumMiddleClickAutoscroll)},
 +    {helium::kHeliumCompactLocationWidthCommandLine,
 +     "Automatic address bar width in compact layout",
-+     "Allows the location bar to automatically reduce its width in the compact browser layout. The omnibox may be uncomfortable to use. Helium flag.",
++     "Allows the location bar to automatically reduce its width in the compact browser layout. The omnibox may be uncomfortable to use. Welium flag.",
 +     kOsDesktop, FEATURE_VALUE_TYPE(features::kHeliumCompactLocationWidth)},
  #endif  /* CHROME_BROWSER_HELIUM_FLAG_ENTRIES_H_ */
 --- a/chrome/browser/ui/ui_features.cc

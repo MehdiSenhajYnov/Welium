@@ -372,7 +372,7 @@
 -    if (protocol === 'chrome:') {
 -      this.$.secondaryText.prepend(document.createTextNode('chrome://'));
 +    if (protocol === 'chrome:' || protocol === 'helium:') {
-+      this.$.secondaryText.prepend(document.createTextNode('helium://'));
++      this.$.secondaryText.prepend(document.createTextNode('welium://'));
      }
    }
  

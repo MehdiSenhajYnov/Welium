@@ -29,15 +29,18 @@ runs:
         set -euxo pipefail
 
         PLATFORM_DIR="$PWD"
-        HELIUM_DIR="$PLATFORM_DIR/helium-chromium"
+        WELIUM_DIR="$PLATFORM_DIR/welium-chromium"
+        if [ ! -d "$WELIUM_DIR" ]; then
+          WELIUM_DIR="$PLATFORM_DIR/helium-chromium"
+        fi
 
         run_upstream() {
-          python3 "$HELIUM_DIR/$1" "${@:2}"
+          python3 "$WELIUM_DIR/$1" "${@:2}"
         }
 
         get_version() {
-          run_upstream utils/helium_version.py \
-            --tree "$HELIUM_DIR" \
+          run_upstream utils/welium_version.py \
+            --tree "$WELIUM_DIR" \
             --platform-tree "$PLATFORM_DIR" \
             --print
         }
@@ -46,7 +49,7 @@ runs:
         version_before=$(get_version)
         export version_before
 
-        pushd "$HELIUM_DIR"
+        pushd "$WELIUM_DIR"
           git fetch origin main
           git checkout origin/main
         popd
@@ -69,7 +72,7 @@ runs:
 
         mkdir -p build/{src,download_cache}
 
-        for file in "$HELIUM_DIR/downloads.ini" "$HELIUM_DIR/deps.ini" "$PLATFORM_DIR/downloads.ini"; do
+        for file in "$WELIUM_DIR/downloads.ini" "$WELIUM_DIR/deps.ini" "$PLATFORM_DIR/downloads.ini"; do
           if ! [ -f "$file" ]; then continue; fi
 
           run_upstream utils/downloads.py retrieve \
@@ -80,10 +83,10 @@ runs:
         done
 
         run_upstream utils/patches.py apply \
-          --no-fuzz build/src "$HELIUM_DIR/patches"
+          --no-fuzz build/src "$WELIUM_DIR/patches"
 
         # refresh platform patches if necessary
-        source "$HELIUM_DIR/devutils/set_quilt_vars.sh"
+        source "$WELIUM_DIR/devutils/set_quilt_vars.sh"
         export QUILT_PATCHES="$PLATFORM_DIR/patches"
 
         pushd build/src
@@ -91,11 +94,17 @@ runs:
         popd
 
         # commit, push, make pr
-        TITLE="update: helium $version_after"
+        TITLE="update: welium $version_after"
 
-        git config user.name "helium-bot"
-        git config user.email "helium-bot@imput.net"
-        git add -u patches helium-chromium revision.txt
+        git config user.name "welium-bot"
+        git config user.email "welium-bot@users.noreply.github.com"
+        git add -u patches revision.txt
+        if [ -e welium-chromium ]; then
+          git add -u welium-chromium
+        fi
+        if [ -e helium-chromium ]; then
+          git add -u helium-chromium
+        fi
 
         PLATFORM_HOOK="$PLATFORM_DIR/.github/bump-hook.sh"
         if [ -f "$PLATFORM_HOOK" ]; then

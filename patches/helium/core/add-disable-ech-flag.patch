@@ -18,7 +18,7 @@
 +    {helium::kDisableEchCommandLine,
 +     "Disable ECH (Encrypted Client Hello)",
 +     "Disables TLS Encrypted Client Hello. Not recommended unless you live in an area with heavy Internet"
-+     " censorship and ECH prevents websites from loading. Helium flag.",
++     " censorship and ECH prevents websites from loading. Welium flag.",
 +     kOsAll, SINGLE_VALUE_TYPE(helium::kDisableEchCommandLine)},
  #endif  /* CHROME_BROWSER_HELIUM_FLAG_ENTRIES_H_ */
 --- a/chrome/browser/ssl/ssl_config_service_manager.cc

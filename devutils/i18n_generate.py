@@ -2,7 +2,7 @@
 # You can use, redistribute, and/or modify this source code under
 # the terms of the GPL-3.0 license that can be found in the LICENSE file.
 """
-String extraction from Helium patches for translation.
+String extraction from Welium patches for translation.
 """
 
 import subprocess
@@ -15,6 +15,12 @@ import utils.name_substitution_utils as namesub # pylint: disable=wrong-import-o
 
 PLATFORMS = ("windows", "macos", "linux")
 REPO_URL = "https://github.com/imputnet/helium-{platform}.git"
+
+
+def rebrand_text(text):
+    """Apply Chromium and upstream Helium product naming for Welium."""
+    text = namesub.replace_text(text)[0]
+    return text.replace("Helium", "Welium").replace("helium.desktop", "welium.desktop")
 
 
 def prep_platform_repos(platforms_dir):
@@ -106,8 +112,8 @@ def extract_strings(repo_root, platforms_dir):
     for patch in get_relevant_patches(repo_root, platforms_dir):
         for hunk in patch:
             for name, desc, message in extract_strings_from_hunk(hunk):
-                context = namesub.replace_text(desc)[0]
-                message = namesub.replace_text(message)[0]
+                context = rebrand_text(desc)
+                message = rebrand_text(message)
 
                 yield {
                     'name': name,

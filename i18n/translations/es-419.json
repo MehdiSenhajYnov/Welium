@@ -1,18 +1,18 @@
 [
   {
     "name": "IDS_SETTINGS_PERFORMANCE_MEMORY_SAVER_MODE_SETTING_DESCRIPTION",
-    "source": "Helium frees up memory from inactive tabs. This gives active tabs and other apps more computer resources and keeps Helium fast. Your inactive tabs automatically become active again when you go back to them.",
-    "message": "Helium libera memoria de las pestañas que se encuentren inactivas. Brindando mas recursos a otras pestañas y aplicaciones, manteniendo Helium rápido. Las pestañas inactivas se resumen automáticamente al regresar a ellas."
+    "source": "Welium frees up memory from inactive tabs. This gives active tabs and other apps more computer resources and keeps Welium fast. Your inactive tabs automatically become active again when you go back to them.",
+    "message": "Welium libera memoria de las pestañas que se encuentren inactivas. Brindando mas recursos a otras pestañas y aplicaciones, manteniendo Welium rápido. Las pestañas inactivas se resumen automáticamente al regresar a ellas."
   },
   {
     "name": "IDS_SETTINGS_PERFORMANCE_BATTERY_SAVER_MODE_SETTING_DESCRIPTION",
-    "source": "Helium conserves battery power by limiting background activity and visual effects, such as smooth scrolling and video frame rates.",
-    "message": "Helium ahorra batería limitando la actividad en segundo plano y los efectos visuales, como el desplazamiento suave y la velocidad de fotogramas en videos."
+    "source": "Welium conserves battery power by limiting background activity and visual effects, such as smooth scrolling and video frame rates.",
+    "message": "Welium ahorra batería limitando la actividad en segundo plano y los efectos visuales, como el desplazamiento suave y la velocidad de fotogramas en videos."
   },
   {
     "name": "IDS_SETTINGS_PERFORMANCE_PRELOAD_TOGGLE_SUMMARY",
-    "source": "Helium preloads pages which makes browsing and searching faster.",
-    "message": "Helium precarga páginas, haciendo que la navegación y las búsquedas sean más rápidas."
+    "source": "Welium preloads pages which makes browsing and searching faster.",
+    "message": "Welium precarga páginas, haciendo que la navegación y las búsquedas sean más rápidas."
   },
   {
     "name": "IDS_SETTINGS_PERFORMANCE_TAB_DISCARDING_EXCEPTIONS_ADD_DIALOG_HELP",
@@ -31,9 +31,9 @@
   },
   {
     "name": "IDS_IMPORTED_FROM_BOOKMARK_FOLDER",
-    "source": "Imported from <ph name=\"BROWSER_NAME\">$1<ex>Helium</ex></ph>",
-    "message": "Importado de <ph name=\"BROWSER_NAME\">$1<ex>Helium</ex></ph>",
-    "feminine": "Importada de <ph name=\"BROWSER_NAME\">$1<ex>Helium</ex></ph>"
+    "source": "Imported from <ph name=\"BROWSER_NAME\">$1<ex>Welium</ex></ph>",
+    "message": "Importado de <ph name=\"BROWSER_NAME\">$1<ex>Welium</ex></ph>",
+    "feminine": "Importada de <ph name=\"BROWSER_NAME\">$1<ex>Welium</ex></ph>"
   },
   {
     "name": "IDS_EXTENSIONS_IMPORTER_LOCK_TITLE",
@@ -47,18 +47,18 @@
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES",
-    "source": "Helium services",
-    "message": "Servicios de Helium"
+    "source": "Welium services",
+    "message": "Servicios de Welium"
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_DESCRIPTION",
-    "source": "Manage what Helium services are allowed in your browser",
-    "message": "Administre qué servicios de Helium se permiten en su navegador"
+    "source": "Manage what Welium services are allowed in your browser",
+    "message": "Administre qué servicios de Welium se permiten en su navegador"
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SCHEMA_NOTICE_TITLE",
-    "source": "Updates to Helium services:",
-    "message": "Actualizaciones de los servicios de Helium:"
+    "source": "Updates to Welium services:",
+    "message": "Actualizaciones de los servicios de Welium:"
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SCHEMA_NOTICE_DESCRIPTION",
@@ -72,23 +72,23 @@
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_TOGGLE",
-    "source": "Allow connecting to Helium services",
-    "message": "Permitir la conexión a los servicios de Helium"
+    "source": "Allow connecting to Welium services",
+    "message": "Permitir la conexión a los servicios de Welium"
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_TOGGLE_DESCRIPTION",
-    "source": "When enabled, Helium will be able to connect to anonymous web services to provide additional functionality. When disabled, additional features will not work.",
-    "message": "Si se habilita, Helium podrá conectarse a servicios web anónimos para proporcionar funcionalidades adicionales. Si se deshabilita, las funciones adicionales no funcionarán."
+    "source": "When enabled, Welium will be able to connect to anonymous web services to provide additional functionality. When disabled, additional features will not work.",
+    "message": "Si se habilita, Welium podrá conectarse a servicios web anónimos para proporcionar funcionalidades adicionales. Si se deshabilita, las funciones adicionales no funcionarán."
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_OVERRIDE",
-    "source": "Use your own instance of Helium services",
-    "message": "Usar instancia propia de los servicios de Helium"
+    "source": "Use your own instance of Welium services",
+    "message": "Usar instancia propia de los servicios de Welium"
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_OVERRIDE_DESCRIPTION",
-    "source": "You can host your own instance of Helium services and use it in your browser instead of the default one. HTTPS only.",
-    "message": "Puede alojar su propia instancia de los servicios de Helium y usarla en su navegador en lugar de la predeterminada. Solo HTTPS."
+    "source": "You can host your own instance of Welium services and use it in your browser instead of the default one. HTTPS only.",
+    "message": "Puede alojar su propia instancia de los servicios de Welium y usarla en su navegador en lugar de la predeterminada. Solo HTTPS."
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_OVERRIDE_DESCRIPTION_WARNING",
@@ -97,18 +97,18 @@
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_OVERRIDE_ARIA_LABEL",
-    "source": "Custom origin URL for Helium services",
-    "message": "URL de origen personalizada para los servicios de Helium"
+    "source": "Custom origin URL for Welium services",
+    "message": "URL de origen personalizada para los servicios de Welium"
   },
   {
     "name": "IDS_APPMENU_TOOLTIP_HELIUM_SERVICES_UPDATE",
-    "source": "Helium services have been updated. Please review the changes.",
-    "message": "Los servicios de Helium se han actualizado. Por favor, revise los cambios."
+    "source": "Welium services have been updated. Please review the changes.",
+    "message": "Los servicios de Welium se han actualizado. Por favor, revise los cambios."
   },
   {
     "name": "IDS_HELIUM_SERVICES_SCHEMA_MENU_ITEM",
-    "source": "Review Helium services updates",
-    "message": "Revisar actualizaciones de los servicios de Helium"
+    "source": "Review Welium services updates",
+    "message": "Revisar actualizaciones de los servicios de Welium"
   },
   {
     "name": "IDS_APP_MENU_BUTTON_HELIUM_SERVICES_UPDATE",
@@ -117,8 +117,8 @@
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_SETUP_PENDING_TEXT",
-    "source": "Helium services are not available until setup is complete to ensure your privacy and consent.",
-    "message": "Los servicios de Helium no están disponibles hasta que se complete la configuración para garantizar su privacidad y consentimiento."
+    "source": "Welium services are not available until setup is complete to ensure your privacy and consent.",
+    "message": "Los servicios de Welium no están disponibles hasta que se complete la configuración para garantizar su privacidad y consentimiento."
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_SETUP_PENDING_BUTTON",
@@ -157,8 +157,8 @@
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_EXT_PROXY_TOGGLE_DESCRIPTION",
-    "source": "When enabled, Helium will proxy extension downloads and updates to protect your privacy. When disabled, downloading and updating extensions will not work.",
-    "message": "Cuando esté habilitado, Helium redirigirá las descargas y actualizaciones de extensiones a través de un proxy para proteger su privacidad. Cuando esté deshabilitado, la descarga y actualización de extensiones no funcionará."
+    "source": "When enabled, Welium will proxy extension downloads and updates to protect your privacy. When disabled, downloading and updating extensions will not work.",
+    "message": "Cuando esté habilitado, Welium redirigirá las descargas y actualizaciones de extensiones a través de un proxy para proteger su privacidad. Cuando esté deshabilitado, la descarga y actualización de extensiones no funcionará."
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_BANGS_TOGGLE",
@@ -167,13 +167,13 @@
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_BANGS_TOGGLE_DESCRIPTION",
-    "source": "Helium will fetch a list of bangs that help you browse the Internet faster, such as !w or !gh. When disabled, bangs will not work.",
-    "message": "Helium descargará una lista de bangs que le ayudan a navegar por Internet más rápido, como !w o !gh. Cuando esté deshabilitado, los bangs no funcionarán."
+    "source": "Welium will fetch a list of bangs that help you browse the Internet faster, such as !w or !gh. When disabled, bangs will not work.",
+    "message": "Welium descargará una lista de bangs que le ayudan a navegar por Internet más rápido, como !w o !gh. Cuando esté deshabilitado, los bangs no funcionarán."
   },
   {
     "name": "IDS_SETTINGS_LANGUAGES_DICTIONARY_DOWNLOAD_FAILED_HELP_HELIUM",
-    "source": "Please check that Helium services are enabled (including spell check downloads) and make sure that the firewall is not blocking downloads from Helium servers.",
-    "message": "Por favor, verifique que los servicios de Helium estén habilitados (incluidas las descargas de corrección ortográfica) y asegúrese de que el firewall no esté bloqueando las descargas de los servidores de Helium."
+    "source": "Please check that Welium services are enabled (including spell check downloads) and make sure that the firewall is not blocking downloads from Welium servers.",
+    "message": "Por favor, verifique que los servicios de Welium estén habilitados (incluidas las descargas de corrección ortográfica) y asegúrese de que el firewall no esté bloqueando las descargas de los servidores de Welium."
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_SPELLCHECK_TOGGLE",
@@ -182,13 +182,13 @@
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_SPELLCHECK_TOGGLE_DESCRIPTION",
-    "source": "Helium will fetch dictionary files used for spell checking when requested. When disabled, spell checking will not work.",
-    "message": "Helium descargará archivos de diccionario utilizados para la corrección ortográfica cuando se soliciten. Cuando esté deshabilitado, la corrección ortográfica no funcionará."
+    "source": "Welium will fetch dictionary files used for spell checking when requested. When disabled, spell checking will not work.",
+    "message": "Welium descargará archivos de diccionario utilizados para la corrección ortográfica cuando se soliciten. Cuando esté deshabilitado, la corrección ortográfica no funcionará."
   },
   {
     "name": "IDS_SETTINGS_ABOUT_PAGE_BROWSER_VERSION",
-    "source": "Version <ph name=\"HELIUM_PRODUCT_VERSION\">$1<ex>0.0.0.0</ex></ph> (<ph name=\"PRODUCT_CHANNEL\">$4<ex>Developer Build</ex></ph>, <ph name=\"CHROMIUM_NAME\">$7</ph> <ph name=\"PRODUCT_VERSION\">$2<ex>15.0.865.0</ex></ph><ph name=\"PRODUCT_VERSION_SUFFIX\">$3<ex>-r123456</ex></ph>) <ph name=\"PRODUCT_MODIFIER\">$5</ph> <ph name=\"PRODUCT_VERSION_BITS\">$6</ph>",
-    "message": "Versión <ph name=\"HELIUM_PRODUCT_VERSION\">$1<ex>0.0.0.0</ex></ph> (<ph name=\"PRODUCT_CHANNEL\">$4<ex>Developer Build</ex></ph>, <ph name=\"CHROMIUM_NAME\">$7</ph> <ph name=\"PRODUCT_VERSION\">$2<ex>15.0.865.0</ex></ph><ph name=\"PRODUCT_VERSION_SUFFIX\">$3<ex>-r123456</ex></ph>) <ph name=\"PRODUCT_MODIFIER\">$5</ph> <ph name=\"PRODUCT_VERSION_BITS\">$6</ph>"
+    "source": "Version <ph name=\"WELIUM_PRODUCT_VERSION\">$1<ex>0.0.0.0</ex></ph> (<ph name=\"PRODUCT_CHANNEL\">$4<ex>Developer Build</ex></ph>, <ph name=\"CHROMIUM_NAME\">$7</ph> <ph name=\"PRODUCT_VERSION\">$2<ex>15.0.865.0</ex></ph><ph name=\"PRODUCT_VERSION_SUFFIX\">$3<ex>-r123456</ex></ph>) <ph name=\"PRODUCT_MODIFIER\">$5</ph> <ph name=\"PRODUCT_VERSION_BITS\">$6</ph>",
+    "message": "Versión <ph name=\"WELIUM_PRODUCT_VERSION\">$1<ex>0.0.0.0</ex></ph> (<ph name=\"PRODUCT_CHANNEL\">$4<ex>Developer Build</ex></ph>, <ph name=\"CHROMIUM_NAME\">$7</ph> <ph name=\"PRODUCT_VERSION\">$2<ex>15.0.865.0</ex></ph><ph name=\"PRODUCT_VERSION_SUFFIX\">$3<ex>-r123456</ex></ph>) <ph name=\"PRODUCT_MODIFIER\">$5</ph> <ph name=\"PRODUCT_VERSION_BITS\">$6</ph>"
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_UPDATE",
@@ -197,13 +197,13 @@
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_UPDATE_DESCRIPTION",
-    "source": "Helium will automatically download and install browser and component updates as they become available. We recommend keeping this setting enabled to ensure you get the latest features and security updates.",
-    "message": "Helium descargará e instalará automáticamente las actualizaciones del navegador y componentes a medida que estén disponibles. Recomendamos mantener esta opción habilitada para asegurarse de recibir las últimas funciones y actualizaciones de seguridad."
+    "source": "Welium will automatically download and install browser and component updates as they become available. We recommend keeping this setting enabled to ensure you get the latest features and security updates.",
+    "message": "Welium descargará e instalará automáticamente las actualizaciones del navegador y componentes a medida que estén disponibles. Recomendamos mantener esta opción habilitada para asegurarse de recibir las últimas funciones y actualizaciones de seguridad."
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_UPDATE_DESCRIPTION",
-    "source": "Helium will automatically download and install browser and component updates as they become available. We recommend keeping this setting enabled to ensure you get the latest features and security updates. Automatic core browser updates are not available on this platform yet, but component updates are. Please use external software to keep Helium up to date.",
-    "message": "Helium descargará e instalará automáticamente las actualizaciones del navegador y componentes a medida que estén disponibles. Recomendamos mantener esta opción habilitada para asegurarse de recibir las últimas funciones y actualizaciones de seguridad. Las actualizaciones automáticas del navegador principal aún no están disponibles en esta plataforma, pero las actualizaciones de componentes sí lo están. Por favor, utilice software externo para mantener Helium actualizado."
+    "source": "Welium will automatically download and install browser and component updates as they become available. We recommend keeping this setting enabled to ensure you get the latest features and security updates. Automatic core browser updates are not available on this platform yet, but component updates are. Please use external software to keep Welium up to date.",
+    "message": "Welium descargará e instalará automáticamente las actualizaciones del navegador y componentes a medida que estén disponibles. Recomendamos mantener esta opción habilitada para asegurarse de recibir las últimas funciones y actualizaciones de seguridad. Las actualizaciones automáticas del navegador principal aún no están disponibles en esta plataforma, pero las actualizaciones de componentes sí lo están. Por favor, utilice software externo para mantener Welium actualizado."
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_UBO",
@@ -212,8 +212,8 @@
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_UBO_DESCRIPTION",
-    "source": "Helium will fetch fresh filter lists for uBlock Origin. All requests to lists are proxied to protect your privacy. When disabled, default filter lists will be loaded from local storage, which are only updated along with Helium. Optional filter lists will be requested without proxying.",
-    "message": "Helium descargará listas de filtros actualizadas para uBlock Origin. Todas las solicitudes a las listas se redirigen a través de un proxy para proteger su privacidad. Cuando esté deshabilitado, las listas de filtros predeterminadas se cargarán desde el almacenamiento local, y solo se actualizan junto con Helium. Las listas de filtros opcionales se solicitarán sin proxy."
+    "source": "Welium will fetch fresh filter lists for uBlock Origin. All requests to lists are proxied to protect your privacy. When disabled, default filter lists will be loaded from local storage, which are only updated along with Welium. Optional filter lists will be requested without proxying.",
+    "message": "Welium descargará listas de filtros actualizadas para uBlock Origin. Todas las solicitudes a las listas se redirigen a través de un proxy para proteger su privacidad. Cuando esté deshabilitado, las listas de filtros predeterminadas se cargarán desde el almacenamiento local, y solo se actualizan junto con Welium. Las listas de filtros opcionales se solicitarán sin proxy."
   },
   {
     "name": "IDS_SETTINGS_NEW_TAB_NEXT_TO_ACTIVE_BUTTON",
@@ -227,8 +227,8 @@
   },
   {
     "name": "IDS_COMPONENTS_SVC_STATUS_ERROR_HELIUM_SERVICES",
-    "source": "Component updates are disabled. See Helium services in settings.",
-    "message": "Las actualizaciones de componentes están deshabilitadas. Consulte los servicios de Helium en la configuración."
+    "source": "Component updates are disabled. See Welium services in settings.",
+    "message": "Las actualizaciones de componentes están deshabilitadas. Consulte los servicios de Welium en la configuración."
   },
   {
     "name": "IDS_TAB_CXMENU_HIBERNATE",
@@ -247,8 +247,8 @@
   },
   {
     "name": "IDS_SETTINGS_ENABLE_DO_NOT_TRACK_DIALOG_TEXT_HELIUM",
-    "source": "Enabling \"Do Not Track\" means that Helium will include a request not to be tracked with your browsing traffic. Whether this request is honored depends on whether a website responds to it and on how it is interpreted. For example, some websites may respond by showing you ads that aren't personalized using your previous browsing data. Many websites may still track you regardless of the request.",
-    "message": "Habilitar \"Do Not Track\" significa que Helium incluirá una solicitud de no ser rastreado junto a su tráfico de navegación. Que esta solicitud sea respetada depende de si un sitio web responde a ella y de cómo se interpreta. Por ejemplo, algunos sitios web pueden responder mostrándole anuncios que no están personalizados con sus datos de navegación anteriores. Muchos sitios web pueden seguir rastreándolo independientemente de la solicitud."
+    "source": "Enabling \"Do Not Track\" means that Welium will include a request not to be tracked with your browsing traffic. Whether this request is honored depends on whether a website responds to it and on how it is interpreted. For example, some websites may respond by showing you ads that aren't personalized using your previous browsing data. Many websites may still track you regardless of the request.",
+    "message": "Habilitar \"Do Not Track\" significa que Welium incluirá una solicitud de no ser rastreado junto a su tráfico de navegación. Que esta solicitud sea respetada depende de si un sitio web responde a ella y de cómo se interpreta. Por ejemplo, algunos sitios web pueden responder mostrándole anuncios que no están personalizados con sus datos de navegación anteriores. Muchos sitios web pueden seguir rastreándolo independientemente de la solicitud."
   },
   {
     "name": "IDS_SETTINGS_ALLOWED_THIRD_PARTY_COOKIES_DESCRIPTION_HELIUM",
@@ -257,8 +257,8 @@
   },
   {
     "name": "IDS_SETTINGS_SUGGEST_PREF_DESC_HELIUM",
-    "source": "When you type in the address bar, Helium sends what you type to your default search engine to get suggestions. This is off in Incognito.",
-    "message": "Cuando escribe en la barra de direcciones, Helium envía lo que escribe a su motor de búsqueda predeterminado para obtener sugerencias. Esto está desactivado en modo Incógnito."
+    "source": "When you type in the address bar, Welium sends what you type to your default search engine to get suggestions. This is off in Incognito.",
+    "message": "Cuando escribe en la barra de direcciones, Welium envía lo que escribe a su motor de búsqueda predeterminado para obtener sugerencias. Esto está desactivado en modo Incógnito."
   },
   {
     "name": "IDS_SETTINGS_SUGGEST_PREF_HELIUM",
@@ -282,8 +282,8 @@
   },
   {
     "name": "IDS_POLICY_SOURCE_HOP",
-    "source": "Helium defaults",
-    "message": "Valores predeterminados de Helium"
+    "source": "Welium defaults",
+    "message": "Valores predeterminados de Welium"
   },
   {
     "name": "IDS_ACCNAME_APP_MENU",
@@ -292,8 +292,8 @@
   },
   {
     "name": "IDS_DOWNLOAD_BUBBLE_INTERRUPTED_SUBPAGE_SUMMARY_HELIUM_SERVICES_DISABLED",
-    "source": "Extension downloads are disabled. Enable this feature in Helium services settings and try again.",
-    "message": "Las descargas de extensiones están deshabilitadas. Habilite esta función en la configuración de servicios de Helium e intente de nuevo."
+    "source": "Extension downloads are disabled. Enable this feature in Welium services settings and try again.",
+    "message": "Las descargas de extensiones están deshabilitadas. Habilite esta función en la configuración de servicios de Welium e intente de nuevo."
   },
   {
     "name": "IDS_DOWNLOAD_BUBBLE_INTERRUPTED_EXTENSION_DL_DISABLED",
@@ -307,13 +307,13 @@
   },
   {
     "name": "IDS_NEW_TAB_OTR_SUBTITLE_HELIUM",
-    "source": "Helium will not save anything about your browsing in Incognito, but downloads and bookmarks will stick around. Your browsing won't leave any traces on this device, and other users won't be able to see your activity.",
-    "message": "Helium no guardará información sobre su navegación en modo Incógnito, pero las descargas y los marcadores sí se conservarán. Su navegación no dejará rastros en este dispositivo y otros usuarios no podrán ver su actividad."
+    "source": "Welium will not save anything about your browsing in Incognito, but downloads and bookmarks will stick around. Your browsing won't leave any traces on this device, and other users won't be able to see your activity.",
+    "message": "Welium no guardará información sobre su navegación en modo Incógnito, pero las descargas y los marcadores sí se conservarán. Su navegación no dejará rastros en este dispositivo y otros usuarios no podrán ver su actividad."
   },
   {
     "name": "IDS_EXTENSIONS_INSTALL_LOCATION_HELIUM",
-    "source": "Helium component",
-    "message": "Componente de Helium"
+    "source": "Welium component",
+    "message": "Componente de Welium"
   },
   {
     "name": "IDS_SETTINGS_BROWSER_LAYOUT",
@@ -417,8 +417,8 @@
   },
   {
     "name": "IDS_SETTINGS_DEFAULT_BROWSER_SECONDARY",
-    "source": "Helium cannot be set as default, because no <ph name=\"DESKTOP_FILENAME\">$1<ex>helium.desktop</ex></ph> file was found in any of: ~/.local/share/applications, /usr/share/applications, /usr/local/share/applications.",
-    "message": "Helium no se puede establecer como navegador predeterminado porque no se encontró ningún archivo <ph name=\"DESKTOP_FILENAME\">$1<ex>helium.desktop</ex></ph> en ninguna de las siguientes ubicaciones: ~/.local/share/applications, /usr/share/applications, /usr/local/share/applications."
+    "source": "Welium cannot be set as default, because no <ph name=\"DESKTOP_FILENAME\">$1<ex>welium.desktop</ex></ph> file was found in any of: ~/.local/share/applications, /usr/share/applications, /usr/local/share/applications.",
+    "message": "Welium no se puede establecer como navegador predeterminado porque no se encontró ningún archivo <ph name=\"DESKTOP_FILENAME\">$1<ex>welium.desktop</ex></ph> en ninguna de las siguientes ubicaciones: ~/.local/share/applications, /usr/share/applications, /usr/local/share/applications."
   },
   {
     "name": "IDS_SETTINGS_CHOOSE_CUSTOM_AVATAR_FILE",

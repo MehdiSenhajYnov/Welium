@@ -1,162 +1,74 @@
-# Contributing to Helium
+# Contributing to Welium
 
-This repository contains Helium's shared Chromium patches, resources, and
-development tooling. Platform-specific packaging and build environments live in
-the platform repositories:
+Welium is a Chromium patchset forked from Helium. Keep changes focused,
+reviewable, and easy to rebase onto upstream.
 
-- [Helium for macOS](https://github.com/imputnet/helium-macos)
-- [Helium for Linux](https://github.com/imputnet/helium-linux)
-- [Helium for Windows](https://github.com/imputnet/helium-windows)
+## Before You Start
 
-The same contribution guidelines apply to all platform repos.
+- Search existing issues before opening a new one.
+- For non-trivial changes, open or reference an issue that explains the problem.
+- Be clear about whether a change is Welium-specific or intended to stay close
+  to upstream Helium.
+- Do not submit generated code or AI-assisted changes that you do not
+  understand and cannot maintain.
 
-## Before you start
+## Working With Patches
 
-### General
+Most browser changes are maintained as quilt patches applied on top of
+Chromium.
 
-- For platform-specific issues or features, open the issue or PR in the
-  related platform repository instead of this one.
-- Do not use AI to generate issue or PR descriptions. You will get banned
-  for spam without review. We want contributions from people, not bots.
+- Avoid editing files in `patches/` by hand unless the change is mechanical or
+  you know how the patch applies.
+- Prefer making changes in a Chromium source tree, refreshing the affected
+  patch, and then validating the series.
+- Keep patch ordering and vendor grouping intact unless there is a concrete
+  reason to move a patch.
+- Internal `helium` names may remain while Welium tracks upstream closely.
+  Rename internals only when the benefit is worth the merge cost.
 
-### Issues
+Typical platform workflow:
 
-- Search existing issues before opening a new bug report or feature request.
-- When creating an issue, please follow the template and be as specific
-  as possible.
-- Please do not create duplicate issues. We reserve the right to ban you
-  for repeatedly wasting our time through ignorance.
+1. Load the platform development environment.
+1. Merge the patch series into the Chromium tree.
+1. Use `quilt` in the Chromium source tree to create or edit a patch.
+1. Refresh patches after changes.
+1. Unmerge the series, validate, and commit.
 
-### Contributions
+## Code Style
 
-- For non-trivial changes, start with an issue and wait until a maintainer
-  confirms the bug or agrees that the feature should be implemented.
-- If an issue you want to work on is stale, mention an active maintainer
-  and show your intent to contribute.
-- Please do not use AI for contributing if you don't fully understand its
-  output. We will permanently ban you if you spam our repos with AI slop.
+- Follow Chromium style and existing local patterns.
+- Keep changes small enough to review.
+- Add tests or validation when changing shared tooling, i18n generation, patch
+  ordering, or product branding.
+- Preserve inherited upstream copyright headers. Use Welium copyright for new
+  Welium-authored files.
 
-## Development
-macOS is our primary development platform, so it's the recommended
-development environment for community contributions.
+## Commit Style
 
-Linux packaging includes a similar development script, so the same guide
-can be applied there too.
+Use a specific scope before the colon and a concrete change summary after it.
 
-[> See development docs in macOS repo][macos-guide]
+Good examples:
 
-## Working with patches
-
-Most code changes in this repository are maintained as quilt patches
-applied on top of Chromium.
-
-- Don't edit files in `patches/` directly unless you know exactly what
-  you're doing.
-- Make code changes in the Chromium source tree, then refresh the
-  affected patch.
-- Keep patch ordering and ownership intact.
-- Follow the existing vendor grouping under `patches/` unless maintainers
-  ask for something different.
-
-When working in a platform repository, the usual workflow is:
-
-1. Load the development environment.
-1. Merge the patch series and push all patches.
-1. Use `quilt` in `build/src` to create or edit a patch.
-1. Refresh patches after your changes.
-1. Unmerge the series, verify, commit.
-
-## Code style
-
-- Follow Chromium style and conventions.
-- Prefer existing Chromium or Helium patterns over introducing new abstractions.
-- Keep changes focused and minimal.
-- Proofread surrounding code before submitting.
-- When adding new Helium-authored files to the Chromium tree, include the Helium
-  copyright header used in other patches.
-- Refer to existing Helium patches for guidance if necessary.
-
-## Git style
-
-### Clean commit messages
-
-We use commit titles that are similar to [Linux Kernel Style][linux-style],
-but with a more flexible scope-first format. And without the email prefix,
-obviously.
-
-Examples of titles from recent history as of writing:
-
-```
-- helium/ui/layout: add a ⌘+S shortcut to toggle vertical tabs
-- helium/ui/pdf-viewer: fix stuck width when sidebar's collapsed
-- deps: update ublock to 1.70.0
-- merge: update to chromium 146.0.7680.75
-- helium/core/keyboard-shortcuts: update command state correctly
+```text
+welium/branding: update product logo assets
+i18n: regenerate Welium source strings
+deps: update ublock to 1.70.0
+merge: update to chromium 146.0.7680.75
 ```
 
-The part before the colon should describe the area being changed (scope),
-and the part after the colon should explain the change itself.
+Avoid generic scopes like `feat`, `fix`, or `chore` when a real area name is
+available.
 
-1. Pick the most helpful scope for the change.
-1. Do not use generic scopes like "feat" or "chore".
-1. Keep titles specific and meaningful rather than generic.
-1. If the change needs extra context, add a body explaining why it was
-   made and what changed.
+## Pull Requests
 
-Make sure that the title is 65 chars long or shorter. This is needed for
-squash merging with a PR reference, so that the total length is 72 chars
-or under.
+Before opening a pull request:
 
-72 is a common length limit before the title gets wrapped into the body
-in most places (such as GitHub). For example, this final commit title is
-exactly 72 characters long:
-
-```
-helium/ui/customize: add change wallpaper button, fix visibility (#1053)
-```
-
-If a multi-commit pull request contains uninformative or malformed commit
-titles, maintainers will ask you to rewrite them before review/merge.
-
-### Clean commit history
-
-Keep branch history tidy before opening a pull request.
-
-- If your changes are big, split them into several commits with a smaller scope.
-- If you find a bug in an unmerged commit, prefer folding the fix into the
-  commit that introduced it.
-- Use interactive rebase extensively to maintain a clean and readable commit
-  history in your branch.
-- Use `git commit --amend` when fixing the latest commit.
-- Use `git commit --fixup=<hash>` for older commits, then squash during an
-  interactive rebase.
-- Use `git cherry-pick <hash>` for single-commit changes if a rebase is
-  too complex.
-- If you rewrite commits that were already pushed, force push the branch with
-  `git push -f` or alike.
-
-This keeps the branch history easier to review, bisect, and revert.
-
-## Pull requests
-
-Before opening a pull request, make sure that:
-
-- The change is tied to an approved feature request or confirmed bug.
-- The branch builds and runs without issues and has been thoroughly tested.
-  Otherwise, the pull request is marked as draft.
-- The pull request description clearly explains the change scope. The
-  description includes visuals (screenshots, videos) if applicable.
-- You mention which platforms you tested on.
-- The branch is rebased on `main`, or at least the latest Chromium milestone.
-
-Small and focused pull requests are much easier to review. Please split your
-changes into several follow-up PRs if necessary.
+- Make sure the branch is rebased on `main`.
+- Explain what changed and why.
+- Mention which checks or platform builds you ran.
+- Include screenshots or video for visible UI changes.
 
 ## Licensing
 
-By contributing to Helium, you agree that your changes will be licensed under
+By contributing to Welium, you agree that your changes will be licensed under
 the repository's existing licensing terms.
-
-<!-- Long referenced links -->
-[macos-guide]: https://github.com/imputnet/helium-macos/blob/main/docs/building.md#development-build-and-environment
-[linux-style]: https://docs.kernel.org/process/submitting-patches.html#the-canonical-patch-format

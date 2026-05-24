@@ -1,18 +1,18 @@
 [
   {
     "name": "IDS_SETTINGS_PERFORMANCE_MEMORY_SAVER_MODE_SETTING_DESCRIPTION",
-    "source": "Helium frees up memory from inactive tabs. This gives active tabs and other apps more computer resources and keeps Helium fast. Your inactive tabs automatically become active again when you go back to them.",
-    "message": "Helium は非アクティブなタブからメモリを解放します。これにより、アクティブなタブや他のアプリがより多くのコンピュータリソースを使用でき、Helium の動作が高速に保たれます。非アクティブなタブは、再度開くと自動的にアクティブになります。"
+    "source": "Welium frees up memory from inactive tabs. This gives active tabs and other apps more computer resources and keeps Welium fast. Your inactive tabs automatically become active again when you go back to them.",
+    "message": "Welium は非アクティブなタブからメモリを解放します。これにより、アクティブなタブや他のアプリがより多くのコンピュータリソースを使用でき、Welium の動作が高速に保たれます。非アクティブなタブは、再度開くと自動的にアクティブになります。"
   },
   {
     "name": "IDS_SETTINGS_PERFORMANCE_BATTERY_SAVER_MODE_SETTING_DESCRIPTION",
-    "source": "Helium conserves battery power by limiting background activity and visual effects, such as smooth scrolling and video frame rates.",
-    "message": "Helium はバックグラウンドアクティビティやスムーズスクロール、動画フレームレートなどの視覚効果を制限してバッテリーを節約します。"
+    "source": "Welium conserves battery power by limiting background activity and visual effects, such as smooth scrolling and video frame rates.",
+    "message": "Welium はバックグラウンドアクティビティやスムーズスクロール、動画フレームレートなどの視覚効果を制限してバッテリーを節約します。"
   },
   {
     "name": "IDS_SETTINGS_PERFORMANCE_PRELOAD_TOGGLE_SUMMARY",
-    "source": "Helium preloads pages which makes browsing and searching faster.",
-    "message": "Helium がページをプリロードすることで、ブラウジングと検索が高速になります。"
+    "source": "Welium preloads pages which makes browsing and searching faster.",
+    "message": "Welium がページをプリロードすることで、ブラウジングと検索が高速になります。"
   },
   {
     "name": "IDS_SETTINGS_PERFORMANCE_TAB_DISCARDING_EXCEPTIONS_ADD_DIALOG_HELP",
@@ -31,8 +31,8 @@
   },
   {
     "name": "IDS_IMPORTED_FROM_BOOKMARK_FOLDER",
-    "source": "Imported from <ph name=\"BROWSER_NAME\">$1<ex>Helium</ex></ph>",
-    "message": "<ph name=\"BROWSER_NAME\">$1<ex>Helium</ex></ph>からインポート"
+    "source": "Imported from <ph name=\"BROWSER_NAME\">$1<ex>Welium</ex></ph>",
+    "message": "<ph name=\"BROWSER_NAME\">$1<ex>Welium</ex></ph>からインポート"
   },
   {
     "name": "IDS_EXTENSIONS_IMPORTER_LOCK_TITLE",
@@ -46,18 +46,18 @@
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES",
-    "source": "Helium services",
-    "message": "Helium サービス"
+    "source": "Welium services",
+    "message": "Welium サービス"
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_DESCRIPTION",
-    "source": "Manage what Helium services are allowed in your browser",
-    "message": "ブラウザで許可する Helium サービスを管理します"
+    "source": "Manage what Welium services are allowed in your browser",
+    "message": "ブラウザで許可する Welium サービスを管理します"
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SCHEMA_NOTICE_TITLE",
-    "source": "Updates to Helium services:",
-    "message": "Helium サービスの更新:"
+    "source": "Updates to Welium services:",
+    "message": "Welium サービスの更新:"
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SCHEMA_NOTICE_DESCRIPTION",
@@ -71,23 +71,23 @@
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_TOGGLE",
-    "source": "Allow connecting to Helium services",
-    "message": "Helium サービスへの接続を許可する"
+    "source": "Allow connecting to Welium services",
+    "message": "Welium サービスへの接続を許可する"
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_TOGGLE_DESCRIPTION",
-    "source": "When enabled, Helium will be able to connect to anonymous web services to provide additional functionality. When disabled, additional features will not work.",
-    "message": "有効にすると、Helium は匿名化されたウェブサービスに接続して追加の機能を提供できるようになります。無効にすると、追加機能は動作しません。"
+    "source": "When enabled, Welium will be able to connect to anonymous web services to provide additional functionality. When disabled, additional features will not work.",
+    "message": "有効にすると、Welium は匿名化されたウェブサービスに接続して追加の機能を提供できるようになります。無効にすると、追加機能は動作しません。"
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_OVERRIDE",
-    "source": "Use your own instance of Helium services",
-    "message": "独自の Helium サービスインスタンスを使用する"
+    "source": "Use your own instance of Welium services",
+    "message": "独自の Welium サービスインスタンスを使用する"
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_OVERRIDE_DESCRIPTION",
-    "source": "You can host your own instance of Helium services and use it in your browser instead of the default one. HTTPS only.",
-    "message": "独自の Helium サービスインスタンスをホストし、デフォルトの代わりにブラウザで使用できます。HTTPS のみ。"
+    "source": "You can host your own instance of Welium services and use it in your browser instead of the default one. HTTPS only.",
+    "message": "独自の Welium サービスインスタンスをホストし、デフォルトの代わりにブラウザで使用できます。HTTPS のみ。"
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_OVERRIDE_DESCRIPTION_WARNING",
@@ -96,18 +96,18 @@
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_OVERRIDE_ARIA_LABEL",
-    "source": "Custom origin URL for Helium services",
-    "message": "Helium サービスのカスタムオリジン URL"
+    "source": "Custom origin URL for Welium services",
+    "message": "Welium サービスのカスタムオリジン URL"
   },
   {
     "name": "IDS_APPMENU_TOOLTIP_HELIUM_SERVICES_UPDATE",
-    "source": "Helium services have been updated. Please review the changes.",
-    "message": "Helium サービスが更新されました。変更内容を確認してください。"
+    "source": "Welium services have been updated. Please review the changes.",
+    "message": "Welium サービスが更新されました。変更内容を確認してください。"
   },
   {
     "name": "IDS_HELIUM_SERVICES_SCHEMA_MENU_ITEM",
-    "source": "Review Helium services updates",
-    "message": "Helium サービスの更新を確認"
+    "source": "Review Welium services updates",
+    "message": "Welium サービスの更新を確認"
   },
   {
     "name": "IDS_APP_MENU_BUTTON_HELIUM_SERVICES_UPDATE",
@@ -116,8 +116,8 @@
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_SETUP_PENDING_TEXT",
-    "source": "Helium services are not available until setup is complete to ensure your privacy and consent.",
-    "message": "プライバシーと同意を確保するため、セットアップが完了するまで Helium サービスは利用できません。"
+    "source": "Welium services are not available until setup is complete to ensure your privacy and consent.",
+    "message": "プライバシーと同意を確保するため、セットアップが完了するまで Welium サービスは利用できません。"
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_SETUP_PENDING_BUTTON",
@@ -156,8 +156,8 @@
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_EXT_PROXY_TOGGLE_DESCRIPTION",
-    "source": "When enabled, Helium will proxy extension downloads and updates to protect your privacy. When disabled, downloading and updating extensions will not work.",
-    "message": "有効にすると、Helium はプライバシーを保護するために拡張機能のダウンロードと更新をプロキシ経由で行います。無効にすると、拡張機能のダウンロードと更新は機能しません。"
+    "source": "When enabled, Welium will proxy extension downloads and updates to protect your privacy. When disabled, downloading and updating extensions will not work.",
+    "message": "有効にすると、Welium はプライバシーを保護するために拡張機能のダウンロードと更新をプロキシ経由で行います。無効にすると、拡張機能のダウンロードと更新は機能しません。"
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_BANGS_TOGGLE",
@@ -166,13 +166,13 @@
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_BANGS_TOGGLE_DESCRIPTION",
-    "source": "Helium will fetch a list of bangs that help you browse the Internet faster, such as !w or !gh. When disabled, bangs will not work.",
-    "message": "Helium は !w や !gh など、インターネットをより速く閲覧するための bangs リストを取得します。無効にすると、bangs は機能しません。"
+    "source": "Welium will fetch a list of bangs that help you browse the Internet faster, such as !w or !gh. When disabled, bangs will not work.",
+    "message": "Welium は !w や !gh など、インターネットをより速く閲覧するための bangs リストを取得します。無効にすると、bangs は機能しません。"
   },
   {
     "name": "IDS_SETTINGS_LANGUAGES_DICTIONARY_DOWNLOAD_FAILED_HELP_HELIUM",
-    "source": "Please check that Helium services are enabled (including spell check downloads) and make sure that the firewall is not blocking downloads from Helium servers.",
-    "message": "Helium サービスが有効になっていること（スペルチェック辞書のダウンロードを含む）を確認し、ファイアウォールが Helium サーバーからのダウンロードをブロックしていないことを確認してください。"
+    "source": "Please check that Welium services are enabled (including spell check downloads) and make sure that the firewall is not blocking downloads from Welium servers.",
+    "message": "Welium サービスが有効になっていること（スペルチェック辞書のダウンロードを含む）を確認し、ファイアウォールが Welium サーバーからのダウンロードをブロックしていないことを確認してください。"
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_SPELLCHECK_TOGGLE",
@@ -181,13 +181,13 @@
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_SPELLCHECK_TOGGLE_DESCRIPTION",
-    "source": "Helium will fetch dictionary files used for spell checking when requested. When disabled, spell checking will not work.",
-    "message": "Helium は要求に応じてスペルチェックに使用する辞書ファイルを取得します。無効にすると、スペルチェックは機能しません。"
+    "source": "Welium will fetch dictionary files used for spell checking when requested. When disabled, spell checking will not work.",
+    "message": "Welium は要求に応じてスペルチェックに使用する辞書ファイルを取得します。無効にすると、スペルチェックは機能しません。"
   },
   {
     "name": "IDS_SETTINGS_ABOUT_PAGE_BROWSER_VERSION",
-    "source": "Version <ph name=\"HELIUM_PRODUCT_VERSION\">$1<ex>0.0.0.0</ex></ph> (<ph name=\"PRODUCT_CHANNEL\">$4<ex>Developer Build</ex></ph>, <ph name=\"CHROMIUM_NAME\">$7</ph> <ph name=\"PRODUCT_VERSION\">$2<ex>15.0.865.0</ex></ph><ph name=\"PRODUCT_VERSION_SUFFIX\">$3<ex>-r123456</ex></ph>) <ph name=\"PRODUCT_MODIFIER\">$5</ph> <ph name=\"PRODUCT_VERSION_BITS\">$6</ph>",
-    "message": "バージョン <ph name=\"HELIUM_PRODUCT_VERSION\">$1<ex>0.0.0.0</ex></ph> (<ph name=\"PRODUCT_CHANNEL\">$4<ex>Developer Build</ex></ph>、<ph name=\"CHROMIUM_NAME\">$7</ph> <ph name=\"PRODUCT_VERSION\">$2<ex>15.0.865.0</ex></ph><ph name=\"PRODUCT_VERSION_SUFFIX\">$3<ex>-r123456</ex></ph>) <ph name=\"PRODUCT_MODIFIER\">$5</ph> <ph name=\"PRODUCT_VERSION_BITS\">$6</ph>"
+    "source": "Version <ph name=\"WELIUM_PRODUCT_VERSION\">$1<ex>0.0.0.0</ex></ph> (<ph name=\"PRODUCT_CHANNEL\">$4<ex>Developer Build</ex></ph>, <ph name=\"CHROMIUM_NAME\">$7</ph> <ph name=\"PRODUCT_VERSION\">$2<ex>15.0.865.0</ex></ph><ph name=\"PRODUCT_VERSION_SUFFIX\">$3<ex>-r123456</ex></ph>) <ph name=\"PRODUCT_MODIFIER\">$5</ph> <ph name=\"PRODUCT_VERSION_BITS\">$6</ph>",
+    "message": "バージョン <ph name=\"WELIUM_PRODUCT_VERSION\">$1<ex>0.0.0.0</ex></ph> (<ph name=\"PRODUCT_CHANNEL\">$4<ex>Developer Build</ex></ph>、<ph name=\"CHROMIUM_NAME\">$7</ph> <ph name=\"PRODUCT_VERSION\">$2<ex>15.0.865.0</ex></ph><ph name=\"PRODUCT_VERSION_SUFFIX\">$3<ex>-r123456</ex></ph>) <ph name=\"PRODUCT_MODIFIER\">$5</ph> <ph name=\"PRODUCT_VERSION_BITS\">$6</ph>"
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_UPDATE",
@@ -196,13 +196,13 @@
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_UPDATE_DESCRIPTION",
-    "source": "Helium will automatically download and install browser and component updates as they become available. We recommend keeping this setting enabled to ensure you get the latest features and security updates.",
-    "message": "Helium はブラウザとコンポーネントの更新が利用可能になると自動的にダウンロードしてインストールします。最新の機能とセキュリティ更新を確実に受け取るために、この設定を有効のままにすることをお勧めします。"
+    "source": "Welium will automatically download and install browser and component updates as they become available. We recommend keeping this setting enabled to ensure you get the latest features and security updates.",
+    "message": "Welium はブラウザとコンポーネントの更新が利用可能になると自動的にダウンロードしてインストールします。最新の機能とセキュリティ更新を確実に受け取るために、この設定を有効のままにすることをお勧めします。"
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_UPDATE_DESCRIPTION",
-    "source": "Helium will automatically download and install browser and component updates as they become available. We recommend keeping this setting enabled to ensure you get the latest features and security updates. Automatic core browser updates are not available on this platform yet, but component updates are. Please use external software to keep Helium up to date.",
-    "message": "Helium はブラウザとコンポーネントの更新が利用可能になると自動的にダウンロードしてインストールします。最新の機能とセキュリティ更新を確実に受け取るために、この設定を有効のままにすることをお勧めします。このプラットフォームではブラウザ本体の自動更新はまだ利用できませんが、コンポーネントの更新は利用可能です。Helium を最新の状態に保つには外部のソフトウェアをご利用ください。"
+    "source": "Welium will automatically download and install browser and component updates as they become available. We recommend keeping this setting enabled to ensure you get the latest features and security updates. Automatic core browser updates are not available on this platform yet, but component updates are. Please use external software to keep Welium up to date.",
+    "message": "Welium はブラウザとコンポーネントの更新が利用可能になると自動的にダウンロードしてインストールします。最新の機能とセキュリティ更新を確実に受け取るために、この設定を有効のままにすることをお勧めします。このプラットフォームではブラウザ本体の自動更新はまだ利用できませんが、コンポーネントの更新は利用可能です。Welium を最新の状態に保つには外部のソフトウェアをご利用ください。"
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_UBO",
@@ -211,8 +211,8 @@
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_UBO_DESCRIPTION",
-    "source": "Helium will fetch fresh filter lists for uBlock Origin. All requests to lists are proxied to protect your privacy. When disabled, default filter lists will be loaded from local storage, which are only updated along with Helium. Optional filter lists will be requested without proxying.",
-    "message": "Helium は uBlock Origin の最新のフィルターリストを取得します。すべてのリストへのリクエストはプライバシー保護のためプロキシ経由で行われます。無効にすると、デフォルトのフィルターリストがローカルストレージから読み込まれ、Helium の更新時にのみ更新されます。オプションのフィルターリストはプロキシを介さずにリクエストされます。"
+    "source": "Welium will fetch fresh filter lists for uBlock Origin. All requests to lists are proxied to protect your privacy. When disabled, default filter lists will be loaded from local storage, which are only updated along with Welium. Optional filter lists will be requested without proxying.",
+    "message": "Welium は uBlock Origin の最新のフィルターリストを取得します。すべてのリストへのリクエストはプライバシー保護のためプロキシ経由で行われます。無効にすると、デフォルトのフィルターリストがローカルストレージから読み込まれ、Welium の更新時にのみ更新されます。オプションのフィルターリストはプロキシを介さずにリクエストされます。"
   },
   {
     "name": "IDS_SETTINGS_NEW_TAB_NEXT_TO_ACTIVE_BUTTON",
@@ -226,8 +226,8 @@
   },
   {
     "name": "IDS_COMPONENTS_SVC_STATUS_ERROR_HELIUM_SERVICES",
-    "source": "Component updates are disabled. See Helium services in settings.",
-    "message": "コンポーネントの更新が無効です。設定の Helium サービスを確認してください。"
+    "source": "Component updates are disabled. See Welium services in settings.",
+    "message": "コンポーネントの更新が無効です。設定の Welium サービスを確認してください。"
   },
   {
     "name": "IDS_TAB_CXMENU_HIBERNATE",
@@ -246,8 +246,8 @@
   },
   {
     "name": "IDS_SETTINGS_ENABLE_DO_NOT_TRACK_DIALOG_TEXT_HELIUM",
-    "source": "Enabling \"Do Not Track\" means that Helium will include a request not to be tracked with your browsing traffic. Whether this request is honored depends on whether a website responds to it and on how it is interpreted. For example, some websites may respond by showing you ads that aren't personalized using your previous browsing data. Many websites may still track you regardless of the request.",
-    "message": "「Do Not Track」を有効にすると、Helium はブラウジングトラフィックにトラッキング拒否のリクエストを含めます。このリクエストが尊重されるかどうかは、ウェブサイトがリクエストに応答するかどうか、またその解釈方法によります。たとえば、一部のウェブサイトは以前の閲覧データに基づかない広告を表示する場合があります。多くのウェブサイトはリクエストに関係なくトラッキングを続ける可能性があります。"
+    "source": "Enabling \"Do Not Track\" means that Welium will include a request not to be tracked with your browsing traffic. Whether this request is honored depends on whether a website responds to it and on how it is interpreted. For example, some websites may respond by showing you ads that aren't personalized using your previous browsing data. Many websites may still track you regardless of the request.",
+    "message": "「Do Not Track」を有効にすると、Welium はブラウジングトラフィックにトラッキング拒否のリクエストを含めます。このリクエストが尊重されるかどうかは、ウェブサイトがリクエストに応答するかどうか、またその解釈方法によります。たとえば、一部のウェブサイトは以前の閲覧データに基づかない広告を表示する場合があります。多くのウェブサイトはリクエストに関係なくトラッキングを続ける可能性があります。"
   },
   {
     "name": "IDS_SETTINGS_ALLOWED_THIRD_PARTY_COOKIES_DESCRIPTION_HELIUM",
@@ -256,8 +256,8 @@
   },
   {
     "name": "IDS_SETTINGS_SUGGEST_PREF_DESC_HELIUM",
-    "source": "When you type in the address bar, Helium sends what you type to your default search engine to get suggestions. This is off in Incognito.",
-    "message": "アドレスバーに入力すると、Helium は入力内容をデフォルトの検索エンジンに送信して候補を取得します。シークレットモードではオフになります。"
+    "source": "When you type in the address bar, Welium sends what you type to your default search engine to get suggestions. This is off in Incognito.",
+    "message": "アドレスバーに入力すると、Welium は入力内容をデフォルトの検索エンジンに送信して候補を取得します。シークレットモードではオフになります。"
   },
   {
     "name": "IDS_SETTINGS_SUGGEST_PREF_HELIUM",
@@ -281,8 +281,8 @@
   },
   {
     "name": "IDS_POLICY_SOURCE_HOP",
-    "source": "Helium defaults",
-    "message": "Helium の既定値"
+    "source": "Welium defaults",
+    "message": "Welium の既定値"
   },
   {
     "name": "IDS_ACCNAME_APP_MENU",
@@ -291,8 +291,8 @@
   },
   {
     "name": "IDS_DOWNLOAD_BUBBLE_INTERRUPTED_SUBPAGE_SUMMARY_HELIUM_SERVICES_DISABLED",
-    "source": "Extension downloads are disabled. Enable this feature in Helium services settings and try again.",
-    "message": "拡張機能のダウンロードが無効になっています。Helium サービスの設定でこの機能を有効にしてから再試行してください。"
+    "source": "Extension downloads are disabled. Enable this feature in Welium services settings and try again.",
+    "message": "拡張機能のダウンロードが無効になっています。Welium サービスの設定でこの機能を有効にしてから再試行してください。"
   },
   {
     "name": "IDS_DOWNLOAD_BUBBLE_INTERRUPTED_EXTENSION_DL_DISABLED",
@@ -306,13 +306,13 @@
   },
   {
     "name": "IDS_NEW_TAB_OTR_SUBTITLE_HELIUM",
-    "source": "Helium will not save anything about your browsing in Incognito, but downloads and bookmarks will stick around. Your browsing won't leave any traces on this device, and other users won't be able to see your activity.",
-    "message": "Helium はシークレットモードでの閲覧履歴を保存しませんが、ダウンロードとブックマークは保持されます。このデバイスに閲覧の痕跡は残らず、他のユーザーがあなたのアクティビティを見ることはできません。"
+    "source": "Welium will not save anything about your browsing in Incognito, but downloads and bookmarks will stick around. Your browsing won't leave any traces on this device, and other users won't be able to see your activity.",
+    "message": "Welium はシークレットモードでの閲覧履歴を保存しませんが、ダウンロードとブックマークは保持されます。このデバイスに閲覧の痕跡は残らず、他のユーザーがあなたのアクティビティを見ることはできません。"
   },
   {
     "name": "IDS_EXTENSIONS_INSTALL_LOCATION_HELIUM",
-    "source": "Helium component",
-    "message": "Helium コンポーネント"
+    "source": "Welium component",
+    "message": "Welium コンポーネント"
   },
   {
     "name": "IDS_SETTINGS_BROWSER_LAYOUT",
@@ -416,8 +416,8 @@
   },
   {
     "name": "IDS_SETTINGS_DEFAULT_BROWSER_SECONDARY",
-    "source": "Helium cannot be set as default, because no <ph name=\"DESKTOP_FILENAME\">$1<ex>helium.desktop</ex></ph> file was found in any of: ~/.local/share/applications, /usr/share/applications, /usr/local/share/applications.",
-    "message": "<ph name=\"DESKTOP_FILENAME\">$1<ex>helium.desktop</ex></ph> ファイルが ~/.local/share/applications、/usr/share/applications、/usr/local/share/applications のいずれにも見つからなかったため、Helium を既定のブラウザに設定できません。"
+    "source": "Welium cannot be set as default, because no <ph name=\"DESKTOP_FILENAME\">$1<ex>welium.desktop</ex></ph> file was found in any of: ~/.local/share/applications, /usr/share/applications, /usr/local/share/applications.",
+    "message": "<ph name=\"DESKTOP_FILENAME\">$1<ex>welium.desktop</ex></ph> ファイルが ~/.local/share/applications、/usr/share/applications、/usr/local/share/applications のいずれにも見つからなかったため、Welium を既定のブラウザに設定できません。"
   },
   {
     "name": "IDS_SETTINGS_CHOOSE_CUSTOM_AVATAR_FILE",

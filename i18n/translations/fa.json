@@ -1,18 +1,18 @@
 [
   {
     "name": "IDS_SETTINGS_PERFORMANCE_MEMORY_SAVER_MODE_SETTING_DESCRIPTION",
-    "source": "Helium frees up memory from inactive tabs. This gives active tabs and other apps more computer resources and keeps Helium fast. Your inactive tabs automatically become active again when you go back to them.",
-    "message": "Helium حافظه زبانه‌های غیرفعال را آزاد می‌کند. این کار منابع بیشتری را در اختیار زبانه‌های فعال و سایر برنامه‌ها قرار می‌دهد و Helium را سریع نگه می‌دارد. زبانه‌های غیرفعال شما هنگام بازگشت به آن‌ها به‌طور خودکار دوباره فعال می‌شوند."
+    "source": "Welium frees up memory from inactive tabs. This gives active tabs and other apps more computer resources and keeps Welium fast. Your inactive tabs automatically become active again when you go back to them.",
+    "message": "Welium حافظه زبانه‌های غیرفعال را آزاد می‌کند. این کار منابع بیشتری را در اختیار زبانه‌های فعال و سایر برنامه‌ها قرار می‌دهد و Welium را سریع نگه می‌دارد. زبانه‌های غیرفعال شما هنگام بازگشت به آن‌ها به‌طور خودکار دوباره فعال می‌شوند."
   },
   {
     "name": "IDS_SETTINGS_PERFORMANCE_BATTERY_SAVER_MODE_SETTING_DESCRIPTION",
-    "source": "Helium conserves battery power by limiting background activity and visual effects, such as smooth scrolling and video frame rates.",
-    "message": "Helium با محدود کردن فعالیت‌های پس‌زمینه و جلوه‌های بصری مانند اسکرول نرم و نرخ فریم ویدیو، مصرف باتری را کاهش می‌دهد."
+    "source": "Welium conserves battery power by limiting background activity and visual effects, such as smooth scrolling and video frame rates.",
+    "message": "Welium با محدود کردن فعالیت‌های پس‌زمینه و جلوه‌های بصری مانند اسکرول نرم و نرخ فریم ویدیو، مصرف باتری را کاهش می‌دهد."
   },
   {
     "name": "IDS_SETTINGS_PERFORMANCE_PRELOAD_TOGGLE_SUMMARY",
-    "source": "Helium preloads pages which makes browsing and searching faster.",
-    "message": "Helium صفحات را از پیش بارگذاری می‌کند که مرور و جستجو را سریع‌تر می‌کند."
+    "source": "Welium preloads pages which makes browsing and searching faster.",
+    "message": "Welium صفحات را از پیش بارگذاری می‌کند که مرور و جستجو را سریع‌تر می‌کند."
   },
   {
     "name": "IDS_SETTINGS_PERFORMANCE_TAB_DISCARDING_EXCEPTIONS_ADD_DIALOG_HELP",
@@ -31,8 +31,8 @@
   },
   {
     "name": "IDS_IMPORTED_FROM_BOOKMARK_FOLDER",
-    "source": "Imported from <ph name=\"BROWSER_NAME\">$1<ex>Helium</ex></ph>",
-    "message": "وارد شده از <ph name=\"BROWSER_NAME\">$1<ex>Helium</ex></ph>"
+    "source": "Imported from <ph name=\"BROWSER_NAME\">$1<ex>Welium</ex></ph>",
+    "message": "وارد شده از <ph name=\"BROWSER_NAME\">$1<ex>Welium</ex></ph>"
   },
   {
     "name": "IDS_EXTENSIONS_IMPORTER_LOCK_TITLE",
@@ -46,18 +46,18 @@
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES",
-    "source": "Helium services",
-    "message": "سرویس‌های Helium"
+    "source": "Welium services",
+    "message": "سرویس‌های Welium"
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_DESCRIPTION",
-    "source": "Manage what Helium services are allowed in your browser",
-    "message": "مدیریت سرویس‌های Helium مجاز در مرورگر شما"
+    "source": "Manage what Welium services are allowed in your browser",
+    "message": "مدیریت سرویس‌های Welium مجاز در مرورگر شما"
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SCHEMA_NOTICE_TITLE",
-    "source": "Updates to Helium services:",
-    "message": "به‌روزرسانی‌های سرویس‌های Helium:"
+    "source": "Updates to Welium services:",
+    "message": "به‌روزرسانی‌های سرویس‌های Welium:"
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SCHEMA_NOTICE_DESCRIPTION",
@@ -71,23 +71,23 @@
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_TOGGLE",
-    "source": "Allow connecting to Helium services",
-    "message": "اجازه اتصال به سرویس‌های Helium"
+    "source": "Allow connecting to Welium services",
+    "message": "اجازه اتصال به سرویس‌های Welium"
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_TOGGLE_DESCRIPTION",
-    "source": "When enabled, Helium will be able to connect to anonymous web services to provide additional functionality. When disabled, additional features will not work.",
-    "message": "در صورت فعال بودن، Helium قادر خواهد بود به‌صورت ناشناس به سرویس‌های وب متصل شود تا قابلیت‌های اضافی را ارائه دهد. در صورت غیرفعال بودن، قابلیت‌های اضافی کار نخواهند کرد."
+    "source": "When enabled, Welium will be able to connect to anonymous web services to provide additional functionality. When disabled, additional features will not work.",
+    "message": "در صورت فعال بودن، Welium قادر خواهد بود به‌صورت ناشناس به سرویس‌های وب متصل شود تا قابلیت‌های اضافی را ارائه دهد. در صورت غیرفعال بودن، قابلیت‌های اضافی کار نخواهند کرد."
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_OVERRIDE",
-    "source": "Use your own instance of Helium services",
-    "message": "استفاده از نمونه شخصی سرویس‌های Helium"
+    "source": "Use your own instance of Welium services",
+    "message": "استفاده از نمونه شخصی سرویس‌های Welium"
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_OVERRIDE_DESCRIPTION",
-    "source": "You can host your own instance of Helium services and use it in your browser instead of the default one. HTTPS only.",
-    "message": "می‌توانید نمونه شخصی خود از سرویس‌های Helium را میزبانی کنید و به جای نمونه پیش‌فرض در مرورگرتان استفاده کنید. فقط HTTPS."
+    "source": "You can host your own instance of Welium services and use it in your browser instead of the default one. HTTPS only.",
+    "message": "می‌توانید نمونه شخصی خود از سرویس‌های Welium را میزبانی کنید و به جای نمونه پیش‌فرض در مرورگرتان استفاده کنید. فقط HTTPS."
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_OVERRIDE_DESCRIPTION_WARNING",
@@ -96,18 +96,18 @@
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_OVERRIDE_ARIA_LABEL",
-    "source": "Custom origin URL for Helium services",
-    "message": "URL مبدأ سفارشی برای سرویس‌های Helium"
+    "source": "Custom origin URL for Welium services",
+    "message": "URL مبدأ سفارشی برای سرویس‌های Welium"
   },
   {
     "name": "IDS_APPMENU_TOOLTIP_HELIUM_SERVICES_UPDATE",
-    "source": "Helium services have been updated. Please review the changes.",
-    "message": "سرویس‌های Helium به‌روزرسانی شده‌اند. لطفاً تغییرات را بررسی کنید."
+    "source": "Welium services have been updated. Please review the changes.",
+    "message": "سرویس‌های Welium به‌روزرسانی شده‌اند. لطفاً تغییرات را بررسی کنید."
   },
   {
     "name": "IDS_HELIUM_SERVICES_SCHEMA_MENU_ITEM",
-    "source": "Review Helium services updates",
-    "message": "بررسی به‌روزرسانی‌های سرویس‌های Helium"
+    "source": "Review Welium services updates",
+    "message": "بررسی به‌روزرسانی‌های سرویس‌های Welium"
   },
   {
     "name": "IDS_APP_MENU_BUTTON_HELIUM_SERVICES_UPDATE",
@@ -116,8 +116,8 @@
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_SETUP_PENDING_TEXT",
-    "source": "Helium services are not available until setup is complete to ensure your privacy and consent.",
-    "message": "سرویس‌های Helium تا تکمیل راه‌اندازی در دسترس نیستند تا حریم خصوصی و رضایت شما تضمین شود."
+    "source": "Welium services are not available until setup is complete to ensure your privacy and consent.",
+    "message": "سرویس‌های Welium تا تکمیل راه‌اندازی در دسترس نیستند تا حریم خصوصی و رضایت شما تضمین شود."
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_SETUP_PENDING_BUTTON",
@@ -156,8 +156,8 @@
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_EXT_PROXY_TOGGLE_DESCRIPTION",
-    "source": "When enabled, Helium will proxy extension downloads and updates to protect your privacy. When disabled, downloading and updating extensions will not work.",
-    "message": "در صورت فعال بودن، Helium دانلود و به‌روزرسانی افزونه‌ها را از طریق پراکسی هدایت می‌کند تا حریم خصوصی شما محافظت شود. در صورت غیرفعال بودن، دانلود و به‌روزرسانی افزونه‌ها کار نخواهد کرد."
+    "source": "When enabled, Welium will proxy extension downloads and updates to protect your privacy. When disabled, downloading and updating extensions will not work.",
+    "message": "در صورت فعال بودن، Welium دانلود و به‌روزرسانی افزونه‌ها را از طریق پراکسی هدایت می‌کند تا حریم خصوصی شما محافظت شود. در صورت غیرفعال بودن، دانلود و به‌روزرسانی افزونه‌ها کار نخواهد کرد."
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_BANGS_TOGGLE",
@@ -166,13 +166,13 @@
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_BANGS_TOGGLE_DESCRIPTION",
-    "source": "Helium will fetch a list of bangs that help you browse the Internet faster, such as !w or !gh. When disabled, bangs will not work.",
-    "message": "Helium فهرستی از bangها را دریافت می‌کند که به شما کمک می‌کنند سریع‌تر در اینترنت مرور کنید، مانند !w یا !gh. در صورت غیرفعال بودن، bangها کار نخواهند کرد."
+    "source": "Welium will fetch a list of bangs that help you browse the Internet faster, such as !w or !gh. When disabled, bangs will not work.",
+    "message": "Welium فهرستی از bangها را دریافت می‌کند که به شما کمک می‌کنند سریع‌تر در اینترنت مرور کنید، مانند !w یا !gh. در صورت غیرفعال بودن، bangها کار نخواهند کرد."
   },
   {
     "name": "IDS_SETTINGS_LANGUAGES_DICTIONARY_DOWNLOAD_FAILED_HELP_HELIUM",
-    "source": "Please check that Helium services are enabled (including spell check downloads) and make sure that the firewall is not blocking downloads from Helium servers.",
-    "message": "لطفاً بررسی کنید که سرویس‌های Helium فعال هستند (از جمله دانلود غلط‌یاب املایی) و مطمئن شوید که فایروال دانلود از سرورهای Helium را مسدود نمی‌کند."
+    "source": "Please check that Welium services are enabled (including spell check downloads) and make sure that the firewall is not blocking downloads from Welium servers.",
+    "message": "لطفاً بررسی کنید که سرویس‌های Welium فعال هستند (از جمله دانلود غلط‌یاب املایی) و مطمئن شوید که فایروال دانلود از سرورهای Welium را مسدود نمی‌کند."
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_SPELLCHECK_TOGGLE",
@@ -181,13 +181,13 @@
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_SPELLCHECK_TOGGLE_DESCRIPTION",
-    "source": "Helium will fetch dictionary files used for spell checking when requested. When disabled, spell checking will not work.",
-    "message": "Helium فایل‌های واژه‌نامه مورد استفاده برای غلط‌یابی املایی را در صورت درخواست دریافت می‌کند. در صورت غیرفعال بودن، غلط‌یابی املایی کار نخواهد کرد."
+    "source": "Welium will fetch dictionary files used for spell checking when requested. When disabled, spell checking will not work.",
+    "message": "Welium فایل‌های واژه‌نامه مورد استفاده برای غلط‌یابی املایی را در صورت درخواست دریافت می‌کند. در صورت غیرفعال بودن، غلط‌یابی املایی کار نخواهد کرد."
   },
   {
     "name": "IDS_SETTINGS_ABOUT_PAGE_BROWSER_VERSION",
-    "source": "Version <ph name=\"HELIUM_PRODUCT_VERSION\">$1<ex>0.0.0.0</ex></ph> (<ph name=\"PRODUCT_CHANNEL\">$4<ex>Developer Build</ex></ph>, <ph name=\"CHROMIUM_NAME\">$7</ph> <ph name=\"PRODUCT_VERSION\">$2<ex>15.0.865.0</ex></ph><ph name=\"PRODUCT_VERSION_SUFFIX\">$3<ex>-r123456</ex></ph>) <ph name=\"PRODUCT_MODIFIER\">$5</ph> <ph name=\"PRODUCT_VERSION_BITS\">$6</ph>",
-    "message": "نسخه <ph name=\"HELIUM_PRODUCT_VERSION\">$1<ex>0.0.0.0</ex></ph> (<ph name=\"PRODUCT_CHANNEL\">$4<ex>Developer Build</ex></ph>، <ph name=\"CHROMIUM_NAME\">$7</ph> <ph name=\"PRODUCT_VERSION\">$2<ex>15.0.865.0</ex></ph><ph name=\"PRODUCT_VERSION_SUFFIX\">$3<ex>-r123456</ex></ph>) <ph name=\"PRODUCT_MODIFIER\">$5</ph> <ph name=\"PRODUCT_VERSION_BITS\">$6</ph>"
+    "source": "Version <ph name=\"WELIUM_PRODUCT_VERSION\">$1<ex>0.0.0.0</ex></ph> (<ph name=\"PRODUCT_CHANNEL\">$4<ex>Developer Build</ex></ph>, <ph name=\"CHROMIUM_NAME\">$7</ph> <ph name=\"PRODUCT_VERSION\">$2<ex>15.0.865.0</ex></ph><ph name=\"PRODUCT_VERSION_SUFFIX\">$3<ex>-r123456</ex></ph>) <ph name=\"PRODUCT_MODIFIER\">$5</ph> <ph name=\"PRODUCT_VERSION_BITS\">$6</ph>",
+    "message": "نسخه <ph name=\"WELIUM_PRODUCT_VERSION\">$1<ex>0.0.0.0</ex></ph> (<ph name=\"PRODUCT_CHANNEL\">$4<ex>Developer Build</ex></ph>، <ph name=\"CHROMIUM_NAME\">$7</ph> <ph name=\"PRODUCT_VERSION\">$2<ex>15.0.865.0</ex></ph><ph name=\"PRODUCT_VERSION_SUFFIX\">$3<ex>-r123456</ex></ph>) <ph name=\"PRODUCT_MODIFIER\">$5</ph> <ph name=\"PRODUCT_VERSION_BITS\">$6</ph>"
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_UPDATE",
@@ -196,13 +196,13 @@
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_UPDATE_DESCRIPTION",
-    "source": "Helium will automatically download and install browser and component updates as they become available. We recommend keeping this setting enabled to ensure you get the latest features and security updates.",
-    "message": "Helium به‌روزرسانی‌های مرورگر و مؤلفه‌ها را به‌طور خودکار دانلود و نصب می‌کند. توصیه می‌کنیم این تنظیم را فعال نگه دارید تا از دریافت آخرین قابلیت‌ها و به‌روزرسانی‌های امنیتی اطمینان حاصل کنید."
+    "source": "Welium will automatically download and install browser and component updates as they become available. We recommend keeping this setting enabled to ensure you get the latest features and security updates.",
+    "message": "Welium به‌روزرسانی‌های مرورگر و مؤلفه‌ها را به‌طور خودکار دانلود و نصب می‌کند. توصیه می‌کنیم این تنظیم را فعال نگه دارید تا از دریافت آخرین قابلیت‌ها و به‌روزرسانی‌های امنیتی اطمینان حاصل کنید."
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_UPDATE_DESCRIPTION",
-    "source": "Helium will automatically download and install browser and component updates as they become available. We recommend keeping this setting enabled to ensure you get the latest features and security updates. Automatic core browser updates are not available on this platform yet, but component updates are. Please use external software to keep Helium up to date.",
-    "message": "Helium به‌روزرسانی‌های مرورگر و مؤلفه‌ها را به‌طور خودکار دانلود و نصب می‌کند. توصیه می‌کنیم این تنظیم را فعال نگه دارید تا از دریافت آخرین قابلیت‌ها و به‌روزرسانی‌های امنیتی اطمینان حاصل کنید. به‌روزرسانی‌های خودکار هسته مرورگر هنوز در این پلتفرم در دسترس نیست، اما به‌روزرسانی مؤلفه‌ها امکان‌پذیر است. لطفاً از نرم‌افزار خارجی برای به‌روز نگه داشتن Helium استفاده کنید."
+    "source": "Welium will automatically download and install browser and component updates as they become available. We recommend keeping this setting enabled to ensure you get the latest features and security updates. Automatic core browser updates are not available on this platform yet, but component updates are. Please use external software to keep Welium up to date.",
+    "message": "Welium به‌روزرسانی‌های مرورگر و مؤلفه‌ها را به‌طور خودکار دانلود و نصب می‌کند. توصیه می‌کنیم این تنظیم را فعال نگه دارید تا از دریافت آخرین قابلیت‌ها و به‌روزرسانی‌های امنیتی اطمینان حاصل کنید. به‌روزرسانی‌های خودکار هسته مرورگر هنوز در این پلتفرم در دسترس نیست، اما به‌روزرسانی مؤلفه‌ها امکان‌پذیر است. لطفاً از نرم‌افزار خارجی برای به‌روز نگه داشتن Welium استفاده کنید."
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_UBO",
@@ -211,8 +211,8 @@
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_UBO_DESCRIPTION",
-    "source": "Helium will fetch fresh filter lists for uBlock Origin. All requests to lists are proxied to protect your privacy. When disabled, default filter lists will be loaded from local storage, which are only updated along with Helium. Optional filter lists will be requested without proxying.",
-    "message": "Helium فهرست‌های فیلتر جدید را برای uBlock Origin دریافت می‌کند. تمام درخواست‌ها به فهرست‌ها برای محافظت از حریم خصوصی شما از طریق پراکسی انجام می‌شوند. در صورت غیرفعال بودن، فهرست‌های فیلتر پیش‌فرض از حافظه محلی بارگذاری می‌شوند که فقط همراه با Helium به‌روزرسانی می‌شوند. فهرست‌های فیلتر اختیاری بدون پراکسی درخواست می‌شوند."
+    "source": "Welium will fetch fresh filter lists for uBlock Origin. All requests to lists are proxied to protect your privacy. When disabled, default filter lists will be loaded from local storage, which are only updated along with Welium. Optional filter lists will be requested without proxying.",
+    "message": "Welium فهرست‌های فیلتر جدید را برای uBlock Origin دریافت می‌کند. تمام درخواست‌ها به فهرست‌ها برای محافظت از حریم خصوصی شما از طریق پراکسی انجام می‌شوند. در صورت غیرفعال بودن، فهرست‌های فیلتر پیش‌فرض از حافظه محلی بارگذاری می‌شوند که فقط همراه با Welium به‌روزرسانی می‌شوند. فهرست‌های فیلتر اختیاری بدون پراکسی درخواست می‌شوند."
   },
   {
     "name": "IDS_SETTINGS_NEW_TAB_NEXT_TO_ACTIVE_BUTTON",
@@ -226,8 +226,8 @@
   },
   {
     "name": "IDS_COMPONENTS_SVC_STATUS_ERROR_HELIUM_SERVICES",
-    "source": "Component updates are disabled. See Helium services in settings.",
-    "message": "به‌روزرسانی مؤلفه‌ها غیرفعال است. سرویس‌های Helium را در تنظیمات ببینید."
+    "source": "Component updates are disabled. See Welium services in settings.",
+    "message": "به‌روزرسانی مؤلفه‌ها غیرفعال است. سرویس‌های Welium را در تنظیمات ببینید."
   },
   {
     "name": "IDS_TAB_CXMENU_HIBERNATE",
@@ -246,8 +246,8 @@
   },
   {
     "name": "IDS_SETTINGS_ENABLE_DO_NOT_TRACK_DIALOG_TEXT_HELIUM",
-    "source": "Enabling \"Do Not Track\" means that Helium will include a request not to be tracked with your browsing traffic. Whether this request is honored depends on whether a website responds to it and on how it is interpreted. For example, some websites may respond by showing you ads that aren't personalized using your previous browsing data. Many websites may still track you regardless of the request.",
-    "message": "فعال‌سازی «Do Not Track» به این معنی است که Helium درخواستی برای عدم ردیابی را همراه با ترافیک مرور شما ارسال می‌کند. اینکه این درخواست مورد توجه قرار گیرد به پاسخ وب‌سایت و نحوه تفسیر آن بستگی دارد. برای مثال، برخی وب‌سایت‌ها ممکن است تبلیغاتی نمایش دهند که بر اساس داده‌های مرور قبلی شما شخصی‌سازی نشده‌اند. بسیاری از وب‌سایت‌ها ممکن است بدون توجه به این درخواست همچنان شما را ردیابی کنند."
+    "source": "Enabling \"Do Not Track\" means that Welium will include a request not to be tracked with your browsing traffic. Whether this request is honored depends on whether a website responds to it and on how it is interpreted. For example, some websites may respond by showing you ads that aren't personalized using your previous browsing data. Many websites may still track you regardless of the request.",
+    "message": "فعال‌سازی «Do Not Track» به این معنی است که Welium درخواستی برای عدم ردیابی را همراه با ترافیک مرور شما ارسال می‌کند. اینکه این درخواست مورد توجه قرار گیرد به پاسخ وب‌سایت و نحوه تفسیر آن بستگی دارد. برای مثال، برخی وب‌سایت‌ها ممکن است تبلیغاتی نمایش دهند که بر اساس داده‌های مرور قبلی شما شخصی‌سازی نشده‌اند. بسیاری از وب‌سایت‌ها ممکن است بدون توجه به این درخواست همچنان شما را ردیابی کنند."
   },
   {
     "name": "IDS_SETTINGS_ALLOWED_THIRD_PARTY_COOKIES_DESCRIPTION_HELIUM",
@@ -256,8 +256,8 @@
   },
   {
     "name": "IDS_SETTINGS_SUGGEST_PREF_DESC_HELIUM",
-    "source": "When you type in the address bar, Helium sends what you type to your default search engine to get suggestions. This is off in Incognito.",
-    "message": "هنگامی که در نوار نشانی تایپ می‌کنید، Helium آنچه را تایپ می‌کنید به موتور جستجوی پیش‌فرض شما ارسال می‌کند تا پیشنهاداتی دریافت کند. این قابلیت در حالت ناشناس غیرفعال است."
+    "source": "When you type in the address bar, Welium sends what you type to your default search engine to get suggestions. This is off in Incognito.",
+    "message": "هنگامی که در نوار نشانی تایپ می‌کنید، Welium آنچه را تایپ می‌کنید به موتور جستجوی پیش‌فرض شما ارسال می‌کند تا پیشنهاداتی دریافت کند. این قابلیت در حالت ناشناس غیرفعال است."
   },
   {
     "name": "IDS_SETTINGS_SUGGEST_PREF_HELIUM",
@@ -281,8 +281,8 @@
   },
   {
     "name": "IDS_POLICY_SOURCE_HOP",
-    "source": "Helium defaults",
-    "message": "پیش‌فرض‌های Helium"
+    "source": "Welium defaults",
+    "message": "پیش‌فرض‌های Welium"
   },
   {
     "name": "IDS_ACCNAME_APP_MENU",
@@ -291,8 +291,8 @@
   },
   {
     "name": "IDS_DOWNLOAD_BUBBLE_INTERRUPTED_SUBPAGE_SUMMARY_HELIUM_SERVICES_DISABLED",
-    "source": "Extension downloads are disabled. Enable this feature in Helium services settings and try again.",
-    "message": "دانلود افزونه‌ها غیرفعال است. این قابلیت را در تنظیمات سرویس‌های Helium فعال کنید و دوباره تلاش کنید."
+    "source": "Extension downloads are disabled. Enable this feature in Welium services settings and try again.",
+    "message": "دانلود افزونه‌ها غیرفعال است. این قابلیت را در تنظیمات سرویس‌های Welium فعال کنید و دوباره تلاش کنید."
   },
   {
     "name": "IDS_DOWNLOAD_BUBBLE_INTERRUPTED_EXTENSION_DL_DISABLED",
@@ -306,13 +306,13 @@
   },
   {
     "name": "IDS_NEW_TAB_OTR_SUBTITLE_HELIUM",
-    "source": "Helium will not save anything about your browsing in Incognito, but downloads and bookmarks will stick around. Your browsing won't leave any traces on this device, and other users won't be able to see your activity.",
-    "message": "Helium هیچ چیزی از مرور شما در حالت ناشناس ذخیره نمی‌کند، اما دانلودها و نشانک‌ها باقی می‌مانند. مرور شما هیچ ردی روی این دستگاه نمی‌گذارد و سایر کاربران نمی‌توانند فعالیت شما را ببینند."
+    "source": "Welium will not save anything about your browsing in Incognito, but downloads and bookmarks will stick around. Your browsing won't leave any traces on this device, and other users won't be able to see your activity.",
+    "message": "Welium هیچ چیزی از مرور شما در حالت ناشناس ذخیره نمی‌کند، اما دانلودها و نشانک‌ها باقی می‌مانند. مرور شما هیچ ردی روی این دستگاه نمی‌گذارد و سایر کاربران نمی‌توانند فعالیت شما را ببینند."
   },
   {
     "name": "IDS_EXTENSIONS_INSTALL_LOCATION_HELIUM",
-    "source": "Helium component",
-    "message": "مؤلفه Helium"
+    "source": "Welium component",
+    "message": "مؤلفه Welium"
   },
   {
     "name": "IDS_SETTINGS_BROWSER_LAYOUT",
@@ -416,8 +416,8 @@
   },
   {
     "name": "IDS_SETTINGS_DEFAULT_BROWSER_SECONDARY",
-    "source": "Helium cannot be set as default, because no <ph name=\"DESKTOP_FILENAME\">$1<ex>helium.desktop</ex></ph> file was found in any of: ~/.local/share/applications, /usr/share/applications, /usr/local/share/applications.",
-    "message": "Helium نمی‌تواند به‌عنوان مرورگر پیش‌فرض تنظیم شود، زیرا فایل <ph name=\"DESKTOP_FILENAME\">$1<ex>helium.desktop</ex></ph> در هیچ‌یک از مسیرهای زیر یافت نشد: ~/.local/share/applications، /usr/share/applications، /usr/local/share/applications."
+    "source": "Welium cannot be set as default, because no <ph name=\"DESKTOP_FILENAME\">$1<ex>welium.desktop</ex></ph> file was found in any of: ~/.local/share/applications, /usr/share/applications, /usr/local/share/applications.",
+    "message": "Welium نمی‌تواند به‌عنوان مرورگر پیش‌فرض تنظیم شود، زیرا فایل <ph name=\"DESKTOP_FILENAME\">$1<ex>welium.desktop</ex></ph> در هیچ‌یک از مسیرهای زیر یافت نشد: ~/.local/share/applications، /usr/share/applications، /usr/local/share/applications."
   },
   {
     "name": "IDS_SETTINGS_CHOOSE_CUSTOM_AVATAR_FILE",

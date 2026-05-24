@@ -1926,7 +1926,7 @@
 +
 +bool IsDynamicCloseCommand(int command_id) {
 +  // AppController swaps Cmd+W/Cmd+Shift+W between Close Tab and Close Window at
-+  // runtime based on the active window. Helium can expose these commands for
++  // runtime based on the active window. Welium can expose these commands for
 +  // additional shortcuts, but should not rewrite their menu-owned defaults.
 +  return command_id == IDC_CLOSE_TAB || command_id == IDC_CLOSE_WINDOW;
 +}

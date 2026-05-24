@@ -172,7 +172,7 @@
 +    {helium::kHeliumZenModeCommandLine,
 +     "Zen Mode",
 +     "Hides browser chrome (toolbar, tab strip, bookmarks bar) and reveals it "
-+     "on hover near the window edges. Helium flag.",
++     "on hover near the window edges. Welium flag.",
 +     kOsDesktop, FEATURE_VALUE_TYPE(features::kHeliumZenMode)},
  #endif  /* CHROME_BROWSER_HELIUM_FLAG_ENTRIES_H_ */
 --- a/chrome/browser/ui/helium/helium_layout_state_controller.cc

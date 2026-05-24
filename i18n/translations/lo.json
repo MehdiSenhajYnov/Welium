@@ -1,18 +1,18 @@
 [
   {
     "name": "IDS_SETTINGS_PERFORMANCE_MEMORY_SAVER_MODE_SETTING_DESCRIPTION",
-    "source": "Helium frees up memory from inactive tabs. This gives active tabs and other apps more computer resources and keeps Helium fast. Your inactive tabs automatically become active again when you go back to them.",
-    "message": "Helium ປົດປ່ອຍໜ່ວຍຄວາມຈຳຈາກແຖບທີ່ບໍ່ໄດ້ໃຊ້ງານ. ນີ້ຈະໃຫ້ແຖບທີ່ໃຊ້ງານຢູ່ ແລະ ແອັບອື່ນໆມີຊັບພະຍາກອນຄອມພິວເຕີຫຼາຍຂຶ້ນ ແລະ ເຮັດໃຫ້ Helium ໄວ. ແຖບທີ່ບໍ່ໄດ້ໃຊ້ງານຂອງທ່ານຈະກັບມາໃຊ້ງານອີກຄັ້ງໂດຍອັດຕະໂນມັດເມື່ອທ່ານກັບໄປຫາພວກມັນ."
+    "source": "Welium frees up memory from inactive tabs. This gives active tabs and other apps more computer resources and keeps Welium fast. Your inactive tabs automatically become active again when you go back to them.",
+    "message": "Welium ປົດປ່ອຍໜ່ວຍຄວາມຈຳຈາກແຖບທີ່ບໍ່ໄດ້ໃຊ້ງານ. ນີ້ຈະໃຫ້ແຖບທີ່ໃຊ້ງານຢູ່ ແລະ ແອັບອື່ນໆມີຊັບພະຍາກອນຄອມພິວເຕີຫຼາຍຂຶ້ນ ແລະ ເຮັດໃຫ້ Welium ໄວ. ແຖບທີ່ບໍ່ໄດ້ໃຊ້ງານຂອງທ່ານຈະກັບມາໃຊ້ງານອີກຄັ້ງໂດຍອັດຕະໂນມັດເມື່ອທ່ານກັບໄປຫາພວກມັນ."
   },
   {
     "name": "IDS_SETTINGS_PERFORMANCE_BATTERY_SAVER_MODE_SETTING_DESCRIPTION",
-    "source": "Helium conserves battery power by limiting background activity and visual effects, such as smooth scrolling and video frame rates.",
-    "message": "Helium ປະຢັດພະລັງງານແບັດເຕີຣີໂດຍການຈຳກັດກິດຈະກຳພື້ນຫຼັງ ແລະ ເອັບເຟັກທາງສາຍຕາ ເຊັ່ນ: ການເລື່ອນລື່ນ ແລະ ອັດຕາເຟຣມວິດີໂອ."
+    "source": "Welium conserves battery power by limiting background activity and visual effects, such as smooth scrolling and video frame rates.",
+    "message": "Welium ປະຢັດພະລັງງານແບັດເຕີຣີໂດຍການຈຳກັດກິດຈະກຳພື້ນຫຼັງ ແລະ ເອັບເຟັກທາງສາຍຕາ ເຊັ່ນ: ການເລື່ອນລື່ນ ແລະ ອັດຕາເຟຣມວິດີໂອ."
   },
   {
     "name": "IDS_SETTINGS_PERFORMANCE_PRELOAD_TOGGLE_SUMMARY",
-    "source": "Helium preloads pages which makes browsing and searching faster.",
-    "message": "Helium ໂຫລດໜ້າລ່ວງໜ້າ ເຊິ່ງເຮັດໃຫ້ການທ່ອງເວັບ ແລະ ການຊອກຫາໄວຂຶ້ນ."
+    "source": "Welium preloads pages which makes browsing and searching faster.",
+    "message": "Welium ໂຫລດໜ້າລ່ວງໜ້າ ເຊິ່ງເຮັດໃຫ້ການທ່ອງເວັບ ແລະ ການຊອກຫາໄວຂຶ້ນ."
   },
   {
     "name": "IDS_SETTINGS_PERFORMANCE_TAB_DISCARDING_EXCEPTIONS_ADD_DIALOG_HELP",
@@ -31,8 +31,8 @@
   },
   {
     "name": "IDS_IMPORTED_FROM_BOOKMARK_FOLDER",
-    "source": "Imported from <ph name=\"BROWSER_NAME\">$1<ex>Helium</ex></ph>",
-    "message": "ນຳເຂົ້າຈາກ <ph name=\"BROWSER_NAME\">$1<ex>Helium</ex></ph>"
+    "source": "Imported from <ph name=\"BROWSER_NAME\">$1<ex>Welium</ex></ph>",
+    "message": "ນຳເຂົ້າຈາກ <ph name=\"BROWSER_NAME\">$1<ex>Welium</ex></ph>"
   },
   {
     "name": "IDS_EXTENSIONS_IMPORTER_LOCK_TITLE",
@@ -46,18 +46,18 @@
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES",
-    "source": "Helium services",
-    "message": "ບໍລິການ Helium"
+    "source": "Welium services",
+    "message": "ບໍລິການ Welium"
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_DESCRIPTION",
-    "source": "Manage what Helium services are allowed in your browser",
-    "message": "ຈັດການບໍລິການ Helium ທີ່ອະນຸຍາດໃນບຣາວເຊີຂອງທ່ານ"
+    "source": "Manage what Welium services are allowed in your browser",
+    "message": "ຈັດການບໍລິການ Welium ທີ່ອະນຸຍາດໃນບຣາວເຊີຂອງທ່ານ"
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SCHEMA_NOTICE_TITLE",
-    "source": "Updates to Helium services:",
-    "message": "ການອັບເດດບໍລິການ Helium:"
+    "source": "Updates to Welium services:",
+    "message": "ການອັບເດດບໍລິການ Welium:"
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SCHEMA_NOTICE_DESCRIPTION",
@@ -71,23 +71,23 @@
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_TOGGLE",
-    "source": "Allow connecting to Helium services",
-    "message": "ອະນຸຍາດໃຫ້ເຊື່ອມຕໍ່ກັບບໍລິການ Helium"
+    "source": "Allow connecting to Welium services",
+    "message": "ອະນຸຍາດໃຫ້ເຊື່ອມຕໍ່ກັບບໍລິການ Welium"
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_TOGGLE_DESCRIPTION",
-    "source": "When enabled, Helium will be able to connect to anonymous web services to provide additional functionality. When disabled, additional features will not work.",
-    "message": "ເມື່ອເປີດໃຊ້ງານ, Helium ຈະສາມາດເຊື່ອມຕໍ່ກັບບໍລິການເວັບທີ່ບໍ່ລະບຸຕົວຕົນເພື່ອໃຫ້ຟັງຊັນເພີ່ມເຕີມ. ເມື່ອປິດ, ຟີເຈີເພີ່ມເຕີມຈະໃຊ້ບໍ່ໄດ້."
+    "source": "When enabled, Welium will be able to connect to anonymous web services to provide additional functionality. When disabled, additional features will not work.",
+    "message": "ເມື່ອເປີດໃຊ້ງານ, Welium ຈະສາມາດເຊື່ອມຕໍ່ກັບບໍລິການເວັບທີ່ບໍ່ລະບຸຕົວຕົນເພື່ອໃຫ້ຟັງຊັນເພີ່ມເຕີມ. ເມື່ອປິດ, ຟີເຈີເພີ່ມເຕີມຈະໃຊ້ບໍ່ໄດ້."
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_OVERRIDE",
-    "source": "Use your own instance of Helium services",
-    "message": "ໃຊ້ອິນສະແຕນບໍລິການ Helium ຂອງທ່ານເອງ"
+    "source": "Use your own instance of Welium services",
+    "message": "ໃຊ້ອິນສະແຕນບໍລິການ Welium ຂອງທ່ານເອງ"
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_OVERRIDE_DESCRIPTION",
-    "source": "You can host your own instance of Helium services and use it in your browser instead of the default one. HTTPS only.",
-    "message": "ທ່ານສາມາດໂຮສອິນສະແຕນບໍລິການ Helium ຂອງທ່ານເອງ ແລະ ໃຊ້ມັນໃນບຣາວເຊີຂອງທ່ານແທນຄ່າເລີ່ມຕົ້ນ. HTTPS ເທົ່ານັ້ນ."
+    "source": "You can host your own instance of Welium services and use it in your browser instead of the default one. HTTPS only.",
+    "message": "ທ່ານສາມາດໂຮສອິນສະແຕນບໍລິການ Welium ຂອງທ່ານເອງ ແລະ ໃຊ້ມັນໃນບຣາວເຊີຂອງທ່ານແທນຄ່າເລີ່ມຕົ້ນ. HTTPS ເທົ່ານັ້ນ."
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_OVERRIDE_DESCRIPTION_WARNING",
@@ -96,18 +96,18 @@
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_OVERRIDE_ARIA_LABEL",
-    "source": "Custom origin URL for Helium services",
-    "message": "URL ຕົ້ນທາງແບບກຳນົດເອງສຳລັບບໍລິການ Helium"
+    "source": "Custom origin URL for Welium services",
+    "message": "URL ຕົ້ນທາງແບບກຳນົດເອງສຳລັບບໍລິການ Welium"
   },
   {
     "name": "IDS_APPMENU_TOOLTIP_HELIUM_SERVICES_UPDATE",
-    "source": "Helium services have been updated. Please review the changes.",
-    "message": "ບໍລິການ Helium ໄດ້ຖືກອັບເດດແລ້ວ. ກະລຸນາກວດສອບການປ່ຽນແປງ."
+    "source": "Welium services have been updated. Please review the changes.",
+    "message": "ບໍລິການ Welium ໄດ້ຖືກອັບເດດແລ້ວ. ກະລຸນາກວດສອບການປ່ຽນແປງ."
   },
   {
     "name": "IDS_HELIUM_SERVICES_SCHEMA_MENU_ITEM",
-    "source": "Review Helium services updates",
-    "message": "ກວດສອບການອັບເດດບໍລິການ Helium"
+    "source": "Review Welium services updates",
+    "message": "ກວດສອບການອັບເດດບໍລິການ Welium"
   },
   {
     "name": "IDS_APP_MENU_BUTTON_HELIUM_SERVICES_UPDATE",
@@ -116,8 +116,8 @@
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_SETUP_PENDING_TEXT",
-    "source": "Helium services are not available until setup is complete to ensure your privacy and consent.",
-    "message": "ບໍລິການ Helium ຈະບໍ່ສາມາດໃຊ້ໄດ້ຈົນກວ່າການຕັ້ງຄ່າຈະສຳເລັດ ເພື່ອຮັບປະກັນຄວາມເປັນສ່ວນຕົວ ແລະ ການຍິນຍອມຂອງທ່ານ."
+    "source": "Welium services are not available until setup is complete to ensure your privacy and consent.",
+    "message": "ບໍລິການ Welium ຈະບໍ່ສາມາດໃຊ້ໄດ້ຈົນກວ່າການຕັ້ງຄ່າຈະສຳເລັດ ເພື່ອຮັບປະກັນຄວາມເປັນສ່ວນຕົວ ແລະ ການຍິນຍອມຂອງທ່ານ."
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_SETUP_PENDING_BUTTON",
@@ -156,8 +156,8 @@
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_EXT_PROXY_TOGGLE_DESCRIPTION",
-    "source": "When enabled, Helium will proxy extension downloads and updates to protect your privacy. When disabled, downloading and updating extensions will not work.",
-    "message": "ເມື່ອເປີດໃຊ້ງານ, Helium ຈະພຣັອກຊີການດາວໂຫລດ ແລະ ອັບເດດສ່ວນຂະຫຍາຍເພື່ອປົກປ້ອງຄວາມເປັນສ່ວນຕົວຂອງທ່ານ. ເມື່ອປິດ, ການດາວໂຫລດ ແລະ ອັບເດດສ່ວນຂະຫຍາຍຈະໃຊ້ບໍ່ໄດ້."
+    "source": "When enabled, Welium will proxy extension downloads and updates to protect your privacy. When disabled, downloading and updating extensions will not work.",
+    "message": "ເມື່ອເປີດໃຊ້ງານ, Welium ຈະພຣັອກຊີການດາວໂຫລດ ແລະ ອັບເດດສ່ວນຂະຫຍາຍເພື່ອປົກປ້ອງຄວາມເປັນສ່ວນຕົວຂອງທ່ານ. ເມື່ອປິດ, ການດາວໂຫລດ ແລະ ອັບເດດສ່ວນຂະຫຍາຍຈະໃຊ້ບໍ່ໄດ້."
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_BANGS_TOGGLE",
@@ -166,13 +166,13 @@
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_BANGS_TOGGLE_DESCRIPTION",
-    "source": "Helium will fetch a list of bangs that help you browse the Internet faster, such as !w or !gh. When disabled, bangs will not work.",
-    "message": "Helium ຈະດຶງລາຍການ bangs ທີ່ຊ່ວຍໃຫ້ທ່ານທ່ອງອິນເຕີເນັດໄວຂຶ້ນ ເຊັ່ນ !w ຫຼື !gh. ເມື່ອປິດ, bangs ຈະໃຊ້ບໍ່ໄດ້."
+    "source": "Welium will fetch a list of bangs that help you browse the Internet faster, such as !w or !gh. When disabled, bangs will not work.",
+    "message": "Welium ຈະດຶງລາຍການ bangs ທີ່ຊ່ວຍໃຫ້ທ່ານທ່ອງອິນເຕີເນັດໄວຂຶ້ນ ເຊັ່ນ !w ຫຼື !gh. ເມື່ອປິດ, bangs ຈະໃຊ້ບໍ່ໄດ້."
   },
   {
     "name": "IDS_SETTINGS_LANGUAGES_DICTIONARY_DOWNLOAD_FAILED_HELP_HELIUM",
-    "source": "Please check that Helium services are enabled (including spell check downloads) and make sure that the firewall is not blocking downloads from Helium servers.",
-    "message": "ກະລຸນາກວດສອບວ່າບໍລິການ Helium ເປີດໃຊ້ງານຢູ່ (ລວມທັງການດາວໂຫລດການກວດການສະກົດ) ແລະ ໃຫ້ແນ່ໃຈວ່າໄຟວໍບໍ່ໄດ້ບລັອກການດາວໂຫລດຈາກເຊີບເວີ Helium."
+    "source": "Please check that Welium services are enabled (including spell check downloads) and make sure that the firewall is not blocking downloads from Welium servers.",
+    "message": "ກະລຸນາກວດສອບວ່າບໍລິການ Welium ເປີດໃຊ້ງານຢູ່ (ລວມທັງການດາວໂຫລດການກວດການສະກົດ) ແລະ ໃຫ້ແນ່ໃຈວ່າໄຟວໍບໍ່ໄດ້ບລັອກການດາວໂຫລດຈາກເຊີບເວີ Welium."
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_SPELLCHECK_TOGGLE",
@@ -181,13 +181,13 @@
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_SPELLCHECK_TOGGLE_DESCRIPTION",
-    "source": "Helium will fetch dictionary files used for spell checking when requested. When disabled, spell checking will not work.",
-    "message": "Helium ຈະດຶງໄຟລ໌ວັດຈະນານຸກົມທີ່ໃຊ້ສຳລັບການກວດການສະກົດເມື່ອມີການຮ້ອງຂໍ. ເມື່ອປິດ, ການກວດການສະກົດຈະໃຊ້ບໍ່ໄດ້."
+    "source": "Welium will fetch dictionary files used for spell checking when requested. When disabled, spell checking will not work.",
+    "message": "Welium ຈະດຶງໄຟລ໌ວັດຈະນານຸກົມທີ່ໃຊ້ສຳລັບການກວດການສະກົດເມື່ອມີການຮ້ອງຂໍ. ເມື່ອປິດ, ການກວດການສະກົດຈະໃຊ້ບໍ່ໄດ້."
   },
   {
     "name": "IDS_SETTINGS_ABOUT_PAGE_BROWSER_VERSION",
-    "source": "Version <ph name=\"HELIUM_PRODUCT_VERSION\">$1<ex>0.0.0.0</ex></ph> (<ph name=\"PRODUCT_CHANNEL\">$4<ex>Developer Build</ex></ph>, <ph name=\"CHROMIUM_NAME\">$7</ph> <ph name=\"PRODUCT_VERSION\">$2<ex>15.0.865.0</ex></ph><ph name=\"PRODUCT_VERSION_SUFFIX\">$3<ex>-r123456</ex></ph>) <ph name=\"PRODUCT_MODIFIER\">$5</ph> <ph name=\"PRODUCT_VERSION_BITS\">$6</ph>",
-    "message": "ເວີຊັນ <ph name=\"HELIUM_PRODUCT_VERSION\">$1<ex>0.0.0.0</ex></ph> (<ph name=\"PRODUCT_CHANNEL\">$4<ex>Developer Build</ex></ph>, <ph name=\"CHROMIUM_NAME\">$7</ph> <ph name=\"PRODUCT_VERSION\">$2<ex>15.0.865.0</ex></ph><ph name=\"PRODUCT_VERSION_SUFFIX\">$3<ex>-r123456</ex></ph>) <ph name=\"PRODUCT_MODIFIER\">$5</ph> <ph name=\"PRODUCT_VERSION_BITS\">$6</ph>"
+    "source": "Version <ph name=\"WELIUM_PRODUCT_VERSION\">$1<ex>0.0.0.0</ex></ph> (<ph name=\"PRODUCT_CHANNEL\">$4<ex>Developer Build</ex></ph>, <ph name=\"CHROMIUM_NAME\">$7</ph> <ph name=\"PRODUCT_VERSION\">$2<ex>15.0.865.0</ex></ph><ph name=\"PRODUCT_VERSION_SUFFIX\">$3<ex>-r123456</ex></ph>) <ph name=\"PRODUCT_MODIFIER\">$5</ph> <ph name=\"PRODUCT_VERSION_BITS\">$6</ph>",
+    "message": "ເວີຊັນ <ph name=\"WELIUM_PRODUCT_VERSION\">$1<ex>0.0.0.0</ex></ph> (<ph name=\"PRODUCT_CHANNEL\">$4<ex>Developer Build</ex></ph>, <ph name=\"CHROMIUM_NAME\">$7</ph> <ph name=\"PRODUCT_VERSION\">$2<ex>15.0.865.0</ex></ph><ph name=\"PRODUCT_VERSION_SUFFIX\">$3<ex>-r123456</ex></ph>) <ph name=\"PRODUCT_MODIFIER\">$5</ph> <ph name=\"PRODUCT_VERSION_BITS\">$6</ph>"
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_UPDATE",
@@ -196,13 +196,13 @@
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_UPDATE_DESCRIPTION",
-    "source": "Helium will automatically download and install browser and component updates as they become available. We recommend keeping this setting enabled to ensure you get the latest features and security updates.",
-    "message": "Helium ຈະດາວໂຫລດ ແລະ ຕິດຕັ້ງການອັບເດດບຣາວເຊີ ແລະ ອົງປະກອບໂດຍອັດຕະໂນມັດເມື່ອມີໃຫ້. ພວກເຮົາແນະນຳໃຫ້ເປີດໃຊ້ການຕັ້ງຄ່ານີ້ໄວ້ເພື່ອຮັບປະກັນວ່າທ່ານຈະໄດ້ຮັບຟີເຈີ ແລະ ການອັບເດດຄວາມປອດໄພຫຼ້າສຸດ."
+    "source": "Welium will automatically download and install browser and component updates as they become available. We recommend keeping this setting enabled to ensure you get the latest features and security updates.",
+    "message": "Welium ຈະດາວໂຫລດ ແລະ ຕິດຕັ້ງການອັບເດດບຣາວເຊີ ແລະ ອົງປະກອບໂດຍອັດຕະໂນມັດເມື່ອມີໃຫ້. ພວກເຮົາແນະນຳໃຫ້ເປີດໃຊ້ການຕັ້ງຄ່ານີ້ໄວ້ເພື່ອຮັບປະກັນວ່າທ່ານຈະໄດ້ຮັບຟີເຈີ ແລະ ການອັບເດດຄວາມປອດໄພຫຼ້າສຸດ."
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_UPDATE_DESCRIPTION",
-    "source": "Helium will automatically download and install browser and component updates as they become available. We recommend keeping this setting enabled to ensure you get the latest features and security updates. Automatic core browser updates are not available on this platform yet, but component updates are. Please use external software to keep Helium up to date.",
-    "message": "Helium ຈະດາວໂຫລດ ແລະ ຕິດຕັ້ງການອັບເດດບຣາວເຊີ ແລະ ອົງປະກອບໂດຍອັດຕະໂນມັດເມື່ອມີໃຫ້. ພວກເຮົາແນະນຳໃຫ້ເປີດໃຊ້ການຕັ້ງຄ່ານີ້ໄວ້ເພື່ອຮັບປະກັນວ່າທ່ານຈະໄດ້ຮັບຟີເຈີ ແລະ ການອັບເດດຄວາມປອດໄພຫຼ້າສຸດ. ການອັບເດດບຣາວເຊີຫຼັກອັດຕະໂນມັດຍັງບໍ່ມີໃຫ້ໃນແພລດຟອມນີ້ເທື່ອ, ແຕ່ການອັບເດດອົງປະກອບມີໃຫ້ແລ້ວ. ກະລຸນາໃຊ້ຊອບແວພາຍນອກເພື່ອຮັກສາ Helium ໃຫ້ທັນສະໄໝ."
+    "source": "Welium will automatically download and install browser and component updates as they become available. We recommend keeping this setting enabled to ensure you get the latest features and security updates. Automatic core browser updates are not available on this platform yet, but component updates are. Please use external software to keep Welium up to date.",
+    "message": "Welium ຈະດາວໂຫລດ ແລະ ຕິດຕັ້ງການອັບເດດບຣາວເຊີ ແລະ ອົງປະກອບໂດຍອັດຕະໂນມັດເມື່ອມີໃຫ້. ພວກເຮົາແນະນຳໃຫ້ເປີດໃຊ້ການຕັ້ງຄ່ານີ້ໄວ້ເພື່ອຮັບປະກັນວ່າທ່ານຈະໄດ້ຮັບຟີເຈີ ແລະ ການອັບເດດຄວາມປອດໄພຫຼ້າສຸດ. ການອັບເດດບຣາວເຊີຫຼັກອັດຕະໂນມັດຍັງບໍ່ມີໃຫ້ໃນແພລດຟອມນີ້ເທື່ອ, ແຕ່ການອັບເດດອົງປະກອບມີໃຫ້ແລ້ວ. ກະລຸນາໃຊ້ຊອບແວພາຍນອກເພື່ອຮັກສາ Welium ໃຫ້ທັນສະໄໝ."
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_UBO",
@@ -211,8 +211,8 @@
   },
   {
     "name": "IDS_SETTINGS_HELIUM_SERVICES_UBO_DESCRIPTION",
-    "source": "Helium will fetch fresh filter lists for uBlock Origin. All requests to lists are proxied to protect your privacy. When disabled, default filter lists will be loaded from local storage, which are only updated along with Helium. Optional filter lists will be requested without proxying.",
-    "message": "Helium ຈະດຶງລາຍການຕົວກອງໃໝ່ສຳລັບ uBlock Origin. ການຮ້ອງຂໍລາຍການທັງໝົດຈະຖືກພຣັອກຊີເພື່ອປົກປ້ອງຄວາມເປັນສ່ວນຕົວຂອງທ່ານ. ເມື່ອປິດ, ລາຍການຕົວກອງເລີ່ມຕົ້ນຈະຖືກໂຫລດຈາກບ່ອນຈັດເກັບທ້ອງຖິ່ນ ເຊິ່ງຈະອັບເດດພ້ອມກັບ Helium ເທົ່ານັ້ນ. ລາຍການຕົວກອງເສີມຈະຖືກຮ້ອງຂໍໂດຍບໍ່ຜ່ານພຣັອກຊີ."
+    "source": "Welium will fetch fresh filter lists for uBlock Origin. All requests to lists are proxied to protect your privacy. When disabled, default filter lists will be loaded from local storage, which are only updated along with Welium. Optional filter lists will be requested without proxying.",
+    "message": "Welium ຈະດຶງລາຍການຕົວກອງໃໝ່ສຳລັບ uBlock Origin. ການຮ້ອງຂໍລາຍການທັງໝົດຈະຖືກພຣັອກຊີເພື່ອປົກປ້ອງຄວາມເປັນສ່ວນຕົວຂອງທ່ານ. ເມື່ອປິດ, ລາຍການຕົວກອງເລີ່ມຕົ້ນຈະຖືກໂຫລດຈາກບ່ອນຈັດເກັບທ້ອງຖິ່ນ ເຊິ່ງຈະອັບເດດພ້ອມກັບ Welium ເທົ່ານັ້ນ. ລາຍການຕົວກອງເສີມຈະຖືກຮ້ອງຂໍໂດຍບໍ່ຜ່ານພຣັອກຊີ."
   },
   {
     "name": "IDS_SETTINGS_NEW_TAB_NEXT_TO_ACTIVE_BUTTON",
@@ -226,8 +226,8 @@
   },
   {
     "name": "IDS_COMPONENTS_SVC_STATUS_ERROR_HELIUM_SERVICES",
-    "source": "Component updates are disabled. See Helium services in settings.",
-    "message": "ການອັບເດດອົງປະກອບຖືກປິດ. ເບິ່ງບໍລິການ Helium ໃນການຕັ້ງຄ່າ."
+    "source": "Component updates are disabled. See Welium services in settings.",
+    "message": "ການອັບເດດອົງປະກອບຖືກປິດ. ເບິ່ງບໍລິການ Welium ໃນການຕັ້ງຄ່າ."
   },
   {
     "name": "IDS_TAB_CXMENU_HIBERNATE",
@@ -246,8 +246,8 @@
   },
   {
     "name": "IDS_SETTINGS_ENABLE_DO_NOT_TRACK_DIALOG_TEXT_HELIUM",
-    "source": "Enabling \"Do Not Track\" means that Helium will include a request not to be tracked with your browsing traffic. Whether this request is honored depends on whether a website responds to it and on how it is interpreted. For example, some websites may respond by showing you ads that aren't personalized using your previous browsing data. Many websites may still track you regardless of the request.",
-    "message": "ການເປີດໃຊ້ \"Do Not Track\" ໝາຍຄວາມວ່າ Helium ຈະລວມຄຳຮ້ອງຂໍບໍ່ໃຫ້ຕິດຕາມໃນການເຂົ້າຊົມເວັບຂອງທ່ານ. ການຮ້ອງຂໍນີ້ຈະຖືກເຄົາລົບຫຼືບໍ່ນັ້ນຂຶ້ນກັບວ່າເວັບໄຊຕອບສະໜອງຫຼືບໍ່ ແລະ ຖືກຕີຄວາມແນວໃດ. ຕົວຢ່າງ, ບາງເວັບໄຊອາດຈະຕອບໂດຍສະແດງໂຄສະນາທີ່ບໍ່ໄດ້ປັບແຕ່ງຕາມຂໍ້ມູນການທ່ອງເວັບຜ່ານມາຂອງທ່ານ. ເວັບໄຊຫຼາຍແຫ່ງອາດຍັງຕິດຕາມທ່ານຢູ່ໂດຍບໍ່ຄຳນຶງເຖິງຄຳຮ້ອງຂໍ."
+    "source": "Enabling \"Do Not Track\" means that Welium will include a request not to be tracked with your browsing traffic. Whether this request is honored depends on whether a website responds to it and on how it is interpreted. For example, some websites may respond by showing you ads that aren't personalized using your previous browsing data. Many websites may still track you regardless of the request.",
+    "message": "ການເປີດໃຊ້ \"Do Not Track\" ໝາຍຄວາມວ່າ Welium ຈະລວມຄຳຮ້ອງຂໍບໍ່ໃຫ້ຕິດຕາມໃນການເຂົ້າຊົມເວັບຂອງທ່ານ. ການຮ້ອງຂໍນີ້ຈະຖືກເຄົາລົບຫຼືບໍ່ນັ້ນຂຶ້ນກັບວ່າເວັບໄຊຕອບສະໜອງຫຼືບໍ່ ແລະ ຖືກຕີຄວາມແນວໃດ. ຕົວຢ່າງ, ບາງເວັບໄຊອາດຈະຕອບໂດຍສະແດງໂຄສະນາທີ່ບໍ່ໄດ້ປັບແຕ່ງຕາມຂໍ້ມູນການທ່ອງເວັບຜ່ານມາຂອງທ່ານ. ເວັບໄຊຫຼາຍແຫ່ງອາດຍັງຕິດຕາມທ່ານຢູ່ໂດຍບໍ່ຄຳນຶງເຖິງຄຳຮ້ອງຂໍ."
   },
   {
     "name": "IDS_SETTINGS_ALLOWED_THIRD_PARTY_COOKIES_DESCRIPTION_HELIUM",
@@ -256,8 +256,8 @@
   },
   {
     "name": "IDS_SETTINGS_SUGGEST_PREF_DESC_HELIUM",
-    "source": "When you type in the address bar, Helium sends what you type to your default search engine to get suggestions. This is off in Incognito.",
-    "message": "ເມື່ອທ່ານພິມໃນແຖບທີ່ຢູ່, Helium ຈະສົ່ງສິ່ງທີ່ທ່ານພິມໄປຫາເຄື່ອງມືຊອກຫາເລີ່ມຕົ້ນຂອງທ່ານເພື່ອຮັບຄຳແນະນຳ. ນີ້ຈະປິດໃນໂໝດບໍ່ເປີດເຜີຍຕົວຕົນ."
+    "source": "When you type in the address bar, Welium sends what you type to your default search engine to get suggestions. This is off in Incognito.",
+    "message": "ເມື່ອທ່ານພິມໃນແຖບທີ່ຢູ່, Welium ຈະສົ່ງສິ່ງທີ່ທ່ານພິມໄປຫາເຄື່ອງມືຊອກຫາເລີ່ມຕົ້ນຂອງທ່ານເພື່ອຮັບຄຳແນະນຳ. ນີ້ຈະປິດໃນໂໝດບໍ່ເປີດເຜີຍຕົວຕົນ."
   },
   {
     "name": "IDS_SETTINGS_SUGGEST_PREF_HELIUM",
@@ -281,8 +281,8 @@
   },
   {
     "name": "IDS_POLICY_SOURCE_HOP",
-    "source": "Helium defaults",
-    "message": "ຄ່າເລີ່ມຕົ້ນ Helium"
+    "source": "Welium defaults",
+    "message": "ຄ່າເລີ່ມຕົ້ນ Welium"
   },
   {
     "name": "IDS_ACCNAME_APP_MENU",
@@ -291,8 +291,8 @@
   },
   {
     "name": "IDS_DOWNLOAD_BUBBLE_INTERRUPTED_SUBPAGE_SUMMARY_HELIUM_SERVICES_DISABLED",
-    "source": "Extension downloads are disabled. Enable this feature in Helium services settings and try again.",
-    "message": "ການດາວໂຫລດສ່ວນຂະຫຍາຍຖືກປິດ. ເປີດໃຊ້ຟີເຈີນີ້ໃນການຕັ້ງຄ່າບໍລິການ Helium ແລ້ວລອງອີກຄັ້ງ."
+    "source": "Extension downloads are disabled. Enable this feature in Welium services settings and try again.",
+    "message": "ການດາວໂຫລດສ່ວນຂະຫຍາຍຖືກປິດ. ເປີດໃຊ້ຟີເຈີນີ້ໃນການຕັ້ງຄ່າບໍລິການ Welium ແລ້ວລອງອີກຄັ້ງ."
   },
   {
     "name": "IDS_DOWNLOAD_BUBBLE_INTERRUPTED_EXTENSION_DL_DISABLED",
@@ -306,13 +306,13 @@
   },
   {
     "name": "IDS_NEW_TAB_OTR_SUBTITLE_HELIUM",
-    "source": "Helium will not save anything about your browsing in Incognito, but downloads and bookmarks will stick around. Your browsing won't leave any traces on this device, and other users won't be able to see your activity.",
-    "message": "Helium ຈະບໍ່ບັນທຶກຫຍັງກ່ຽວກັບການທ່ອງເວັບຂອງທ່ານໃນໂໝດບໍ່ເປີດເຜີຍຕົວຕົນ, ແຕ່ການດາວໂຫລດ ແລະ ບຸກມາກຈະຍັງຄົງຢູ່. ການທ່ອງເວັບຂອງທ່ານຈະບໍ່ທິ້ງຮ່ອງຮອຍໃດໆໃນອຸປະກອນນີ້, ແລະ ຜູ້ໃຊ້ຄົນອື່ນຈະບໍ່ສາມາດເຫັນກິດຈະກຳຂອງທ່ານ."
+    "source": "Welium will not save anything about your browsing in Incognito, but downloads and bookmarks will stick around. Your browsing won't leave any traces on this device, and other users won't be able to see your activity.",
+    "message": "Welium ຈະບໍ່ບັນທຶກຫຍັງກ່ຽວກັບການທ່ອງເວັບຂອງທ່ານໃນໂໝດບໍ່ເປີດເຜີຍຕົວຕົນ, ແຕ່ການດາວໂຫລດ ແລະ ບຸກມາກຈະຍັງຄົງຢູ່. ການທ່ອງເວັບຂອງທ່ານຈະບໍ່ທິ້ງຮ່ອງຮອຍໃດໆໃນອຸປະກອນນີ້, ແລະ ຜູ້ໃຊ້ຄົນອື່ນຈະບໍ່ສາມາດເຫັນກິດຈະກຳຂອງທ່ານ."
   },
   {
     "name": "IDS_EXTENSIONS_INSTALL_LOCATION_HELIUM",
-    "source": "Helium component",
-    "message": "ອົງປະກອບ Helium"
+    "source": "Welium component",
+    "message": "ອົງປະກອບ Welium"
   },
   {
     "name": "IDS_SETTINGS_BROWSER_LAYOUT",
@@ -416,8 +416,8 @@
   },
   {
     "name": "IDS_SETTINGS_DEFAULT_BROWSER_SECONDARY",
-    "source": "Helium cannot be set as default, because no <ph name=\"DESKTOP_FILENAME\">$1<ex>helium.desktop</ex></ph> file was found in any of: ~/.local/share/applications, /usr/share/applications, /usr/local/share/applications.",
-    "message": "ບໍ່ສາມາດຕັ້ງ Helium ເປັນຄ່າເລີ່ມຕົ້ນໄດ້, ເພາະວ່າບໍ່ພົບໄຟລ໌ <ph name=\"DESKTOP_FILENAME\">$1<ex>helium.desktop</ex></ph> ໃນໂຟນເດີໃດໆຕໍ່ໄປນີ້: ~/.local/share/applications, /usr/share/applications, /usr/local/share/applications."
+    "source": "Welium cannot be set as default, because no <ph name=\"DESKTOP_FILENAME\">$1<ex>welium.desktop</ex></ph> file was found in any of: ~/.local/share/applications, /usr/share/applications, /usr/local/share/applications.",
+    "message": "ບໍ່ສາມາດຕັ້ງ Welium ເປັນຄ່າເລີ່ມຕົ້ນໄດ້, ເພາະວ່າບໍ່ພົບໄຟລ໌ <ph name=\"DESKTOP_FILENAME\">$1<ex>welium.desktop</ex></ph> ໃນໂຟນເດີໃດໆຕໍ່ໄປນີ້: ~/.local/share/applications, /usr/share/applications, /usr/local/share/applications."
   },
   {
     "name": "IDS_SETTINGS_CHOOSE_CUSTOM_AVATAR_FILE",

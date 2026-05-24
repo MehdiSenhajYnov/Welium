@@ -83,7 +83,7 @@
  #ifndef CHROME_BROWSER_HELIUM_FLAG_ENTRIES_H_
  #define CHROME_BROWSER_HELIUM_FLAG_ENTRIES_H_
 +    {helium::kChannelCommandLine,
-+     "Update channel", "Selects which update channel to use for update checking. Helium flag.",
++     "Update channel", "Selects which update channel to use for update checking. Welium flag.",
 +     kOsAll, MULTI_VALUE_TYPE(helium::kChannelChoices)},
      {helium::kEnergySaverFrameRateCommandLine,
       "Maximum frame rate for Energy Saver",

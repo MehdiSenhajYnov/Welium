@@ -4,7 +4,7 @@
      // AboutFlagsHistogramTest unit test to verify this process).
  };
  
-+// Flags that either break Helium functionality or are not relevant to Helium
++// Flags that either break Welium functionality or are not relevant to Welium
 +constexpr auto kExcludedFlags = base::MakeFixedFlatSet<std::string_view>({
 +  // Misc UI features
 +#if BUILDFLAG(IS_WIN)
@@ -21,11 +21,11 @@
 +  "first-run-desktop-revamp",
 +  "horizontal-tab-strip-combo-button",
 +
-+  // Google's experimental APIs that don't work in Helium
++  // Google's experimental APIs that don't work in Welium
 +  // due to missing model binaries
 +  "translation-api-streaming-by-sentence",
 +
-+  // Misc features not relevant to Helium
++  // Misc features not relevant to Welium
 +  "extensions-menu-access-control",
 +  "extensions-collapse-main-menu",
 +

@@ -4,9 +4,7 @@ For your pull request to not get closed without review, please confirm that:
       (an approved feature request, or confirmed bug).
 - [ ] I tested that my contribution works locally, and does not break anything,
       otherwise I have marked my PR as draft.
-- [ ] If my contribution is non-trivial, I did not use AI to write most of it.
-- [x] I understand that I will be permanently banned from interacting with this
-      organization if I lied by checking any of these checkboxes.
+- [ ] I understand and can maintain every non-trivial change in this PR.
 
 Tested on (check one or more):
 - [ ] Windows

@@ -52,8 +52,8 @@
       " censorship and ECH prevents websites from loading. Helium flag.",
       kOsAll, SINGLE_VALUE_TYPE(helium::kDisableEchCommandLine)},
 +    {helium::kHeliumNoiseCommandLine,
-+     "Helium Noise",
-+     "Helium's anti-fingerprinting functionality. Adds insignificant noise to various features to deceive fingerprinting scripts. Enabled by default, must be enabled for other anti-fingerprinting features to work. Helium flag.",
++     "Welium Noise",
++     "Welium's anti-fingerprinting functionality. Adds insignificant noise to various features to deceive fingerprinting scripts. Enabled by default, must be enabled for other anti-fingerprinting features to work. Welium flag.",
 +     kOsAll, FEATURE_VALUE_TYPE(blink::features::kHeliumNoise)},
  #endif  /* CHROME_BROWSER_HELIUM_FLAG_ENTRIES_H_ */
 --- a/third_party/blink/common/features.cc
@@ -62,7 +62,7 @@
  // `RuntimeEnabledFeatures)`, they should still be ordered in this section based
  // on the identifier name of the generated feature.
  
-+// Helium Noise; required for fingerprinting protection features.
++// Welium Noise; required for fingerprinting protection features.
 +BASE_FEATURE(kHeliumNoise,
 +             base::FEATURE_ENABLED_BY_DEFAULT);
 +

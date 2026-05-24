@@ -152,7 +152,7 @@
  #include "ui/gfx/geometry/size.h"
  
  enum class LayoutConstant {
-+  // The base padding used in Helium UI.
++  // The base padding used in Welium UI.
 +  kHeliumBasePadding,
 +
    // The size of the avatar icon in the profile row of the app menu.

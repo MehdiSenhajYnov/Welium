@@ -168,7 +168,7 @@
    }
    downloader->set_manifest_query_params(manifest_query_params);
 -  downloader->set_ping_enabled_domain("google.com");
-+  downloader->set_ping_enabled_domain("helium.computer");
++  downloader->set_ping_enabled_domain("welium.invalid");
    return downloader;
  }
  
@@ -230,7 +230,7 @@
 +    Proxy extension downloads and updates
 +  </message>
 +  <message name="IDS_SETTINGS_HELIUM_SERVICES_EXT_PROXY_TOGGLE_DESCRIPTION" desc="Description of the toggle for enabling/disabling of downloading and proxying extensions">
-+    When enabled, Helium will proxy extension downloads and updates to protect your privacy. When disabled, downloading and updating extensions will not work.
++    When enabled, Welium will proxy extension downloads and updates to protect your privacy. When disabled, downloading and updating extensions will not work.
 +  </message>
    <message name="IDS_SETTINGS_HELIUM_SERVICES_OVERRIDE" desc="Text input for overriding the Helium services server">
      Use your own instance of Helium services
